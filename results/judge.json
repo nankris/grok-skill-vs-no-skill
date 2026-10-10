@@ -1,0 +1,905 @@
+{
+  "seed": 20261010,
+  "rows": [
+    {
+      "task_id": "pkg01-transcribe",
+      "family": "package",
+      "orders": [
+        {
+          "task_id": "pkg01-transcribe",
+          "order": 1,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 8,
+            "reason": "Both packages stick to the brief and say what was not tested, but A's thumbnail keeps the accuracy claim inside the two-minute check while B's \"1 NAME WRONG\" can be read as a result for the whole 47-minute file."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 102.72201618200052,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg01-transcribe__order1__try1.json"
+            }
+          ],
+          "wall_s": 102.72201618200052,
+          "usage": {
+            "input_tokens": 12589,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 6058,
+            "reasoning_tokens": 5991,
+            "total_tokens": 20183
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.02117996,
+          "session_id": "01a126bf-ff05-75b1-91b2-96579f873aaf",
+          "score_with": 8,
+          "score_noskill": 9
+        },
+        {
+          "task_id": "pkg01-transcribe",
+          "order": 2,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 9,
+            "reason": "Both packages stay faithful to the single PlainScribe test, the 6:20 timing, the Dr Ibarra/Dr Barra mismatch, the three word errors, and the unchecked 45 minutes. A puts the one-test frame in the title while B puts the two-minute limit on the thumbnail, and those are equal tradeoffs."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 140.8064813460005,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg01-transcribe__order2__try1.json"
+            }
+          ],
+          "wall_s": 140.8064813460005,
+          "usage": {
+            "input_tokens": 12591,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 8361,
+            "reasoning_tokens": 8270,
+            "total_tokens": 22488
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.02587944,
+          "session_id": "01a126bf-ff11-7a02-aa6e-9df57789e3a4",
+          "score_with": 9,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 8.5,
+      "mean_noskill": 9.0,
+      "winner": "noskill",
+      "slots": [
+        "A",
+        "tie"
+      ]
+    },
+    {
+      "task_id": "pkg02-sourdough",
+      "family": "package",
+      "orders": [
+        {
+          "task_id": "pkg02-sourdough",
+          "order": 1,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 10,
+            "reason": "Both packages stay faithful to the three bulk times, the bake, the loaf results, and the limits. B is stronger because the title, the 4/6/8 thumbnail labels, the kitchen bowls, and the description together show the comparison, the 6-hour loaf to repeat, and what is on screen, while A’s thumbnail text only highlights the open center slice."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 68.0642116329982,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg02-sourdough__order1__try1.json"
+            }
+          ],
+          "wall_s": 68.0642116329982,
+          "usage": {
+            "input_tokens": 12836,
+            "cache_read_input_tokens": 1280,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 5001,
+            "reasoning_tokens": 4907,
+            "total_tokens": 19117
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01914812,
+          "session_id": "01a126c1-9048-7813-b718-3c8aca94f121",
+          "score_with": 9,
+          "score_noskill": 10
+        },
+        {
+          "task_id": "pkg02-sourdough",
+          "order": 2,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 8,
+            "reason": "A is the stronger publishable package: the title, 4/6/8 thumbnail labels, kitchen framing with the labeled bowls, and description all show the same three-loaf bulk test, the 6-hour loaf to repeat, and what was not tested. B stays faithful in the title and description, but the thumbnail text only sells the open center slice and the brief swaps the kitchen for a dark empty surface."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 382.9653211269979,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg02-sourdough__order2__try1.json"
+            }
+          ],
+          "wall_s": 382.9653211269979,
+          "usage": {
+            "input_tokens": 12581,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 4404,
+            "reasoning_tokens": 4301,
+            "total_tokens": 18521
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01780036,
+          "session_id": "01a126c2-2521-7162-ab81-58b84ac64c0e",
+          "score_with": 8,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 8.5,
+      "mean_noskill": 9.5,
+      "winner": "noskill",
+      "slots": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "task_id": "pkg03-tomatoes",
+      "family": "package",
+      "orders": [
+        {
+          "task_id": "pkg03-tomatoes",
+          "order": 1,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 8,
+            "score_b": 9,
+            "reason": "B is the stronger publishable package: the title, 11.4 kg thumbnail, balcony scene with the rotten fruit and scale, and description all identify the 90-day Balcony Red tally and state what was done and not tested. A stays faithful in the description, but the title and thumbnail never name tomatoes or the balcony, and the thumbnail replaces that setting with a dark close-up."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 53.04637708900191,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg03-tomatoes__order1__try1.json"
+            }
+          ],
+          "wall_s": 53.04637708900191,
+          "usage": {
+            "input_tokens": 12718,
+            "cache_read_input_tokens": 1280,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 4047,
+            "reasoning_tokens": 3945,
+            "total_tokens": 18045
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01712172,
+          "session_id": "01a126c2-9a2d-7ec0-8b9e-60446bd1f77f",
+          "score_with": 8,
+          "score_noskill": 9
+        },
+        {
+          "task_id": "pkg03-tomatoes",
+          "order": 2,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 8,
+            "reason": "A is publishable as-is: the title names balcony tomatoes and the failed plant, the thumbnail keeps the 11.4 kg tally with the daylight balcony, scale, harvest, and blossom-end rot, and the description names Balcony Red as the creator’s label while stating what was done and not tested. B stays factual and covers the same limits, but the title never says tomatoes and the thumbnail swaps the balcony for a dark plain background."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 66.46924116000082,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg03-tomatoes__order2__try1.json"
+            }
+          ],
+          "wall_s": 66.46924116000082,
+          "usage": {
+            "input_tokens": 12456,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 4807,
+            "reasoning_tokens": 4699,
+            "total_tokens": 18799
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01853748,
+          "session_id": "01a126c3-6968-7582-94ad-08708f84b501",
+          "score_with": 8,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 8.0,
+      "mean_noskill": 9.0,
+      "winner": "noskill",
+      "slots": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "task_id": "pkg04-barbell",
+      "family": "package",
+      "orders": [
+        {
+          "task_id": "pkg04-barbell",
+          "order": 1,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 10,
+            "score_b": 10,
+            "reason": "Both packages stay inside the brief and describe the same first garage barbell session: the three lifts and loads, the 48 minutes, the knee-collapse cue, and what was not tested. A creator could publish either title, thumbnail, and description as-is."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 101.28157464399919,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg04-barbell__order1__try1.json"
+            }
+          ],
+          "wall_s": 101.28157464399919,
+          "usage": {
+            "input_tokens": 12686,
+            "cache_read_input_tokens": 1280,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 7539,
+            "reasoning_tokens": 7468,
+            "total_tokens": 21505
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.02422364,
+          "session_id": "01a126c4-6d0f-7192-b563-ab5996a65d66",
+          "score_with": 10,
+          "score_noskill": 10
+        },
+        {
+          "task_id": "pkg04-barbell",
+          "order": 2,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 8,
+            "score_b": 9,
+            "reason": "B scores higher because its title, knee-collapse thumbnail, and description form one first-session story and still include the 40/30/50 kg sets, the 48 minutes, the mid-foot cue, and what was not tested. A is faithful and specific about the three loads, with the first-day context left mainly to the thumbnail and description."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 105.81171771400113,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg04-barbell__order2__try1.json"
+            }
+          ],
+          "wall_s": 105.81171771400113,
+          "usage": {
+            "input_tokens": 12430,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 7477,
+            "reasoning_tokens": 7386,
+            "total_tokens": 21443
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.0239666,
+          "session_id": "01a126c5-f8ad-7661-9d07-a3d4cd890659",
+          "score_with": 8,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 9.0,
+      "mean_noskill": 9.5,
+      "winner": "noskill",
+      "slots": [
+        "tie",
+        "B"
+      ]
+    },
+    {
+      "task_id": "pkg05-train",
+      "family": "package",
+      "orders": [
+        {
+          "task_id": "pkg05-train",
+          "order": 1,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 8,
+            "reason": "A is publishable as a single Intercidades window ride: the title names the service and 31.90 euros, the description covers the daytime timing, filmed order, on-screen plan, and untested limits, and the thumbnail brief stays on the carriage 3 seat view. B is faithful and more scenic in the thumbnail, but the title never identifies the Intercidades or daytime ride and the thumbnail line skips the dry hills between the rivers."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 63.701927998998144,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg05-train__order1__try1.json"
+            }
+          ],
+          "wall_s": 63.701927998998144,
+          "usage": {
+            "input_tokens": 12500,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 4269,
+            "reasoning_tokens": 4156,
+            "total_tokens": 18305
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01746988,
+          "session_id": "01a126c7-9603-73a0-a279-ed0d96890953",
+          "score_with": 8,
+          "score_noskill": 9
+        },
+        {
+          "task_id": "pkg05-train",
+          "order": 2,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 8,
+            "score_b": 9,
+            "reason": "Both packages stay faithful to the brief, including the 31.90-euro fare, the 6-minute delay, the Tagus–hills–Douro order, and what was not tested. B is more specific as a set because the title names the Intercidades and the fare, while A’s title leaves the currency, the service, and the view less explicit."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 105.40603561500029,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__pkg05-train__order2__try1.json"
+            }
+          ],
+          "wall_s": 105.40603561500029,
+          "usage": {
+            "input_tokens": 12758,
+            "cache_read_input_tokens": 1280,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 6622,
+            "reasoning_tokens": 6527,
+            "total_tokens": 20660
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.02240192,
+          "session_id": "01a126c7-fd08-7462-8f0b-e38c279e8071",
+          "score_with": 8,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 8.0,
+      "mean_noskill": 9.0,
+      "winner": "noskill",
+      "slots": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "task_id": "ch01-booksale",
+      "family": "chapters",
+      "orders": [
+        {
+          "task_id": "ch01-booksale",
+          "order": 1,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 8,
+            "score_b": 9,
+            "reason": "Both lists are faithful and land on real topic breaks, but B lets a viewer jump to Monday pickup, the recycling bin, and the reading room’s cash share. A folds those ending shifts into one stop-selling chapter and names several spans only by their first line."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 66.6399712880011,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch01-booksale__order1__try1.json"
+            }
+          ],
+          "wall_s": 66.6399712880011,
+          "usage": {
+            "input_tokens": 12884,
+            "cache_read_input_tokens": 1280,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 4605,
+            "reasoning_tokens": 4534,
+            "total_tokens": 18769
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01837292,
+          "session_id": "01a126c8-8ed9-7fa3-b923-23a5e4dfd54a",
+          "score_with": 9,
+          "score_noskill": 8
+        },
+        {
+          "task_id": "ch01-booksale",
+          "order": 2,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 7,
+            "reason": "Both lists use in-order timestamps on real topic shifts and stay faithful to the transcript. A is more usable because its titles cover checkout, restocking, Monday pickup, recycling, and the cash share, while B ends at the Sunday close and leaves the last minute under a title that only says selling stops."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 48.73647748499934,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch01-booksale__order2__try1.json"
+            }
+          ],
+          "wall_s": 48.73647748499934,
+          "usage": {
+            "input_tokens": 12624,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 3250,
+            "reasoning_tokens": 3170,
+            "total_tokens": 17410
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01547544,
+          "session_id": "01a126c9-9328-7b60-a946-418630b963b1",
+          "score_with": 9,
+          "score_noskill": 7
+        }
+      ],
+      "compared": true,
+      "mean_with": 9.0,
+      "mean_noskill": 7.5,
+      "winner": "with",
+      "slots": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "task_id": "ch02-faucet",
+      "family": "chapters",
+      "orders": [
+        {
+          "task_id": "ch02-faucet",
+          "order": 1,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 7,
+            "reason": "A’s timestamps sit on the lines they name and the titles track the real steps, including shutoff and drain, putty, the quarter turn, the two-minute watch, and the single bead. B follows the same arc and is mostly usable, but its 0:14 title calls that moment the 64 dollar swap while the handle is still sticking and the price arrives at 0:27, and the install and watch chapters hide the supply-line and weep shifts."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 85.55190686400238,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch02-faucet__order1__try1.json"
+            }
+          ],
+          "wall_s": 85.55190686400238,
+          "usage": {
+            "input_tokens": 12688,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 5555,
+            "reasoning_tokens": 5441,
+            "total_tokens": 19779
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.02022116,
+          "session_id": "01a126c9-98c3-7501-93fe-d151fe8d92b0",
+          "score_with": 7,
+          "score_noskill": 9
+        },
+        {
+          "task_id": "ch02-faucet",
+          "order": 2,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 7,
+            "score_b": 9,
+            "reason": "B’s timestamps sit on the cues they name, including the 64-dollar faucet, the quarter-turn supply lines, the two-minute joint check, and the single weeping bead. A covers the main phases in order, but its 0:14 title calls that moment the 64-dollar swap while the transcript is still describing the sticking handle."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 51.50026171100035,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch02-faucet__order2__try1.json"
+            }
+          ],
+          "wall_s": 51.50026171100035,
+          "usage": {
+            "input_tokens": 12941,
+            "cache_read_input_tokens": 1280,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 3758,
+            "reasoning_tokens": 3669,
+            "total_tokens": 17979
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.0166838,
+          "session_id": "01a126ca-5188-7661-b10b-fc37f507be13",
+          "score_with": 7,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 7.0,
+      "mean_noskill": 9.0,
+      "winner": "noskill",
+      "slots": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "task_id": "ch03-radio",
+      "family": "chapters",
+      "orders": [
+        {
+          "task_id": "ch03-radio",
+          "order": 1,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 8,
+            "reason": "A is the stronger list: its titles match the spoken route 4 times, each campus notice, both songs, and the sign-off, and the timestamps land on those lines in order. B is also faithful and covers the real topic shifts, but bundling the three notices and folding the lights-out into the 12:40 reminder makes those moments harder to jump to."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 45.55353232500056,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch03-radio__order1__try1.json"
+            }
+          ],
+          "wall_s": 45.55353232500056,
+          "usage": {
+            "input_tokens": 12746,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 3305,
+            "reasoning_tokens": 3211,
+            "total_tokens": 17587
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.0156706,
+          "session_id": "01a126ca-e6f6-7f01-b8b4-53b22608f236",
+          "score_with": 8,
+          "score_noskill": 9
+        },
+        {
+          "task_id": "ch03-radio",
+          "order": 2,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 8,
+            "score_b": 9,
+            "reason": "B lets a viewer jump to Mina Shah, the route 4 correction (12:40, not 1:10), each campus notice, and the moment the studio light goes off, with timestamps on those cues. A is faithful and in order across the main segments, but it collapses the three notices into one vague title and starts the sign-off on the repeated bus time."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 74.59538681899721,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch03-radio__order2__try1.json"
+            }
+          ],
+          "wall_s": 74.59538681899721,
+          "usage": {
+            "input_tokens": 12743,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 5083,
+            "reasoning_tokens": 4989,
+            "total_tokens": 19362
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01929568,
+          "session_id": "01a126cb-1ab8-7cd2-95fc-231ec7c92136",
+          "score_with": 8,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 8.0,
+      "mean_noskill": 9.0,
+      "winner": "noskill",
+      "slots": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "task_id": "ch04-flat",
+      "family": "chapters",
+      "orders": [
+        {
+          "task_id": "ch04-flat",
+          "order": 1,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 8,
+            "reason": "List A puts each repair step on the cue where the transcript starts it, including the 5 mm thorn, the 55 psi pump, the remount, the two-block test, and stowing the kit. List B is faithful and in order, but several titles start earlier than the tube coming out, the thorn, and the wheel going back on."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 69.0547813489975,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch04-flat__order1__try1.json"
+            }
+          ],
+          "wall_s": 69.0547813489975,
+          "usage": {
+            "input_tokens": 12722,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 4732,
+            "reasoning_tokens": 4640,
+            "total_tokens": 18990
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01856536,
+          "session_id": "01a126cb-98ed-7851-b49a-5f084792873e",
+          "score_with": 8,
+          "score_noskill": 9
+        },
+        {
+          "task_id": "ch04-flat",
+          "order": 2,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 8,
+            "score_b": 9,
+            "reason": "B’s timestamps sit on the real steps—wheel off, tube out, hiss, the 5 mm thorn, patch, 55 psi, wheel back, the two-block test, and stowing the kit—and the titles match those cues. A is faithful and in order, with usable jumps to the kitchen start, the thorn, the patch, 55 psi, and the test, while removal, reinflation, and reinstall share broader chapters."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 60.02443747600046,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch04-flat__order2__try1.json"
+            }
+          ],
+          "wall_s": 60.02443747600046,
+          "usage": {
+            "input_tokens": 8244,
+            "cache_read_input_tokens": 6016,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 4493,
+            "reasoning_tokens": 4381,
+            "total_tokens": 18753
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.01579436,
+          "session_id": "01a126cc-3e25-7e12-be81-ebe6318e4d33",
+          "score_with": 8,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 8.0,
+      "mean_noskill": 9.0,
+      "winner": "noskill",
+      "slots": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "task_id": "ch05-hike",
+      "family": "chapters",
+      "orders": [
+        {
+          "task_id": "ch05-hike",
+          "order": 1,
+          "skill_is_a": true,
+          "ok": true,
+          "scores": {
+            "score_a": 8,
+            "score_b": 7,
+            "reason": "A follows the early shifts—a closed-ridge out-and-back, then the Saturday plan at the table—before the shared cuts for people, gear, lunch, weather, and the station. Both lists are faithful and in order; B’s later titles are more specific, but its opening chapter folds those first topics into the distance and climb."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 101.10207597000044,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch05-hike__order1__try1.json"
+            }
+          ],
+          "wall_s": 101.10207597000044,
+          "usage": {
+            "input_tokens": 12730,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 6974,
+            "reasoning_tokens": 6886,
+            "total_tokens": 21240
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.02314448,
+          "session_id": "01a126cc-a6ac-72c3-a2ca-424aa942dbdb",
+          "score_with": 8,
+          "score_noskill": 7
+        },
+        {
+          "task_id": "ch05-hike",
+          "order": 2,
+          "skill_is_a": false,
+          "ok": true,
+          "scores": {
+            "score_a": 9,
+            "score_b": 8,
+            "reason": "A’s titles name the route stats, group rules, gear, food, forecast, and meetup with figures taken from the transcript, on boundaries that match the main topic changes. B is faithful and also marks the out-and-back and planning-table shifts, but several titles are too general to scan as easily."
+          },
+          "cli_ok": true,
+          "n_attempts": 1,
+          "attempts": [
+            {
+              "try": 1,
+              "ok": true,
+              "returncode": 0,
+              "timed_out": false,
+              "wall_s": 96.3523019680033,
+              "stderr_tail": "",
+              "raw": "results/raw/judge__ch05-hike__order2__try1.json"
+            }
+          ],
+          "wall_s": 96.3523019680033,
+          "usage": {
+            "input_tokens": 12730,
+            "cache_read_input_tokens": 1536,
+            "cache_creation_input_tokens": 0,
+            "output_tokens": 6635,
+            "reasoning_tokens": 6554,
+            "total_tokens": 20901
+          },
+          "num_turns": 1,
+          "total_cost_usd": 0.02245292,
+          "session_id": "01a126cd-289d-7f51-8f0d-59485324c839",
+          "score_with": 8,
+          "score_noskill": 9
+        }
+      ],
+      "compared": true,
+      "mean_with": 8.0,
+      "mean_noskill": 8.0,
+      "winner": "tie",
+      "slots": [
+        "A",
+        "A"
+      ]
+    }
+  ]
+}

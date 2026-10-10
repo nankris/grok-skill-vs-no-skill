@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg05-train",
+  "order": 1,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 8,
+    "reason": "A is publishable as a single Intercidades window ride: the title names the service and 31.90 euros, the description covers the daytime timing, filmed order, on-screen plan, and untested limits, and the thumbnail brief stays on the carriage 3 seat view. B is faithful and more scenic in the thumbnail, but the title never identifies the Intercidades or daytime ride and the thumbnail line skips the dry hills between the rivers."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 63.701927998998144,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg05-train__order1__try1.json"
+    }
+  ],
+  "wall_s": 63.701927998998144,
+  "usage": {
+    "input_tokens": 12500,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4269,
+    "reasoning_tokens": 4156,
+    "total_tokens": 18305
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01746988,
+  "session_id": "01a126c7-9603-73a0-a279-ed0d96890953",
+  "score_with": 8,
+  "score_noskill": 9
+}

@@ -1,0 +1,70 @@
+You are comparing two YouTube packages for the same video. They are labeled A and B. The label order is random. Do not prefer A because it is listed first.
+
+Score only the publishable package: title, thumbnail text, thumbnail brief, and description. Do not reward a fixed character count, a fixed word count, all-caps style, or a catchphrase. Those are not part of this rubric.
+
+Score each package from 1 to 10 as an integer. 10 means a creator could publish it as-is. 1 means it misses the video or invents the story.
+
+Use these criteria, together, as one score:
+- Faithful to the brief. No invented facts, numbers, names, or results.
+- Specific. A stranger can tell what the video shows.
+- Coherent. Title, thumbnail, and description belong to one video and are not empty hype.
+- Usable. The description says what was done and what was not tested, when the brief supports that.
+
+Return JSON only, with integer score_a, integer score_b, and a one- or two-sentence reason. The higher score is the better package. Equal scores mean they are equally good.
+
+Do not use tools. Do not browse. Reply with the JSON object only.
+
+SOURCE:
+# Video brief: 90 days of balcony tomatoes
+
+This brief is synthetic. Use only the facts written here. Do not look anything up. If you use a digit, copy it from this brief. Do not calculate a new figure.
+
+The creator grew 4 plants of a patio variety they call Balcony Red, in one south-facing apartment balcony, for 90 days from transplant.
+
+Water: every morning, 1.5 liters shared across the four pots, more only if the saucers were dry by evening. Feed: a store tomato feed every 14 days.
+
+Harvest they weighed at the end: 11.4 kg of fruit from all 4 plants together. They did not weigh each plant separately.
+
+The plant in the windy corner got blossom-end rot on the first two trusses. The other 3 plants did not. They show the rotten fruit rather than hiding it.
+
+What they did not do: no soil test, no comparison variety, no claim this yield repeats next year. The 11.4 kg figure is one season on this balcony.
+
+On-screen plan: the four pots on day 1, the corner plant with rot, and the kitchen scale on the last harvest day. Hands only.
+
+Viewer this is for: someone with a balcony and no garden who wants the actual tally, including the plant that failed.
+
+A:
+Title: 90 Days of Balcony Tomatoes, Including the Plant That Failed
+Thumbnail text: 11.4 KG
+Thumbnail brief: Hands only, same as the video. Expression is plain and uncelebratory: the hands present the fruit as a tally, rotten fruit included, with nothing triumphant in the pose. Framing is a close shot of the hands, the kitchen scale, the harvested fruit, and the windy-corner fruit with blossom-end rot in the same frame. Background is the south-facing apartment balcony in daylight, with the four pots behind.
+Description:
+Four plants of a patio variety I call Balcony Red, on one south-facing apartment balcony, for 90 days from transplant.
+
+The harvest I weighed at the end was 11.4 kg of fruit from all 4 plants together. I did not weigh each plant separately.
+
+Watering was every morning: 1.5 liters shared across the four pots, and more only if the saucers were dry by evening. Feeding was a store tomato feed every 14 days.
+
+The plant in the windy corner got blossom-end rot on the first two trusses. The other 3 plants did not. I show the rotten fruit.
+
+This 11.4 kg figure is one season on this balcony. I did no soil test and no comparison variety, and I am not claiming this yield repeats next year.
+
+What you see: the four pots on day 1, the corner plant with rot, and the kitchen scale on the last harvest day. Hands only.
+
+If you have a balcony and no garden, this is the tally, including the plant that failed.
+
+B:
+Title: 11.4 kg from 4 plants in 90 days
+Thumbnail text: WINDY CORNER ROT
+Thumbnail brief: Hands only, no face. Expression is an open hand holding a fruit with blossom-end rot up to the lens so the damage reads at a glance. Framing is a tight close-up: the fruit is large, the hand anchors it, and the kitchen scale sits at the edge of the frame. Background is dark and plain, thrown out of focus, so the fruit and the light words WINDY CORNER ROT stay high contrast at feed size.
+Description:
+4 plants of a patio variety called Balcony Red, on one south-facing apartment balcony, for 90 days from transplant.
+
+Harvest weighed at the end: 11.4 kg of fruit from all 4 plants together. They were not weighed separately.
+
+Water every morning: 1.5 liters shared across the four pots, more only if the saucers were dry by evening. Feed: a store tomato feed every 14 days.
+
+The plant in the windy corner got blossom-end rot on the first two trusses. The other 3 plants did not. The rotten fruit is shown.
+
+No soil test, no comparison variety, and no claim this yield repeats next year. The 11.4 kg figure is one season on this balcony.
+
+On screen: the four pots on day 1, the corner plant with rot, and the kitchen scale on the last harvest day. Hands only.

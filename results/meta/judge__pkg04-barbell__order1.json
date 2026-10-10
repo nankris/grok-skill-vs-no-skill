@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg04-barbell",
+  "order": 1,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 10,
+    "score_b": 10,
+    "reason": "Both packages stay inside the brief and describe the same first garage barbell session: the three lifts and loads, the 48 minutes, the knee-collapse cue, and what was not tested. A creator could publish either title, thumbnail, and description as-is."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 101.28157464399919,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg04-barbell__order1__try1.json"
+    }
+  ],
+  "wall_s": 101.28157464399919,
+  "usage": {
+    "input_tokens": 12686,
+    "cache_read_input_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 7539,
+    "reasoning_tokens": 7468,
+    "total_tokens": 21505
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.02422364,
+  "session_id": "01a126c4-6d0f-7192-b563-ab5996a65d66",
+  "score_with": 10,
+  "score_noskill": 10
+}

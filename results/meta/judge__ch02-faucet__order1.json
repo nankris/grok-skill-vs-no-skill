@@ -1,0 +1,38 @@
+{
+  "task_id": "ch02-faucet",
+  "order": 1,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 7,
+    "reason": "A’s timestamps sit on the lines they name and the titles track the real steps, including shutoff and drain, putty, the quarter turn, the two-minute watch, and the single bead. B follows the same arc and is mostly usable, but its 0:14 title calls that moment the 64 dollar swap while the handle is still sticking and the price arrives at 0:27, and the install and watch chapters hide the supply-line and weep shifts."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 85.55190686400238,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch02-faucet__order1__try1.json"
+    }
+  ],
+  "wall_s": 85.55190686400238,
+  "usage": {
+    "input_tokens": 12688,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 5555,
+    "reasoning_tokens": 5441,
+    "total_tokens": 19779
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.02022116,
+  "session_id": "01a126c9-98c3-7501-93fe-d151fe8d92b0",
+  "score_with": 7,
+  "score_noskill": 9
+}

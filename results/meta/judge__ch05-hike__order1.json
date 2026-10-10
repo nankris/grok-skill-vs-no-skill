@@ -1,0 +1,38 @@
+{
+  "task_id": "ch05-hike",
+  "order": 1,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 8,
+    "score_b": 7,
+    "reason": "A follows the early shifts—a closed-ridge out-and-back, then the Saturday plan at the table—before the shared cuts for people, gear, lunch, weather, and the station. Both lists are faithful and in order; B’s later titles are more specific, but its opening chapter folds those first topics into the distance and climb."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 101.10207597000044,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch05-hike__order1__try1.json"
+    }
+  ],
+  "wall_s": 101.10207597000044,
+  "usage": {
+    "input_tokens": 12730,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 6974,
+    "reasoning_tokens": 6886,
+    "total_tokens": 21240
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.02314448,
+  "session_id": "01a126cc-a6ac-72c3-a2ca-424aa942dbdb",
+  "score_with": 8,
+  "score_noskill": 7
+}

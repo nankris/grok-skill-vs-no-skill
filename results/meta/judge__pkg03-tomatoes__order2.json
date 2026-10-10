@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg03-tomatoes",
+  "order": 2,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 8,
+    "reason": "A is publishable as-is: the title names balcony tomatoes and the failed plant, the thumbnail keeps the 11.4 kg tally with the daylight balcony, scale, harvest, and blossom-end rot, and the description names Balcony Red as the creator’s label while stating what was done and not tested. B stays factual and covers the same limits, but the title never says tomatoes and the thumbnail swaps the balcony for a dark plain background."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 66.46924116000082,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg03-tomatoes__order2__try1.json"
+    }
+  ],
+  "wall_s": 66.46924116000082,
+  "usage": {
+    "input_tokens": 12456,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4807,
+    "reasoning_tokens": 4699,
+    "total_tokens": 18799
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01853748,
+  "session_id": "01a126c3-6968-7582-94ad-08708f84b501",
+  "score_with": 8,
+  "score_noskill": 9
+}

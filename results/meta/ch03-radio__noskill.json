@@ -1,0 +1,52 @@
+{
+  "task_id": "ch03-radio",
+  "arm": "noskill",
+  "family": "chapters",
+  "label": "Campus radio rundown",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 109.48291751299985,
+      "stderr_tail": "",
+      "raw": "results/raw/ch03-radio__noskill__try1.json"
+    }
+  ],
+  "wall_s": 109.48291751299985,
+  "wall_s_all_attempts": 109.48291751299985,
+  "usage": {
+    "input_tokens": 45483,
+    "cache_read_input_tokens": 50304,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 9801,
+    "reasoning_tokens": 8750,
+    "total_tokens": 105588
+  },
+  "num_turns": 5,
+  "total_cost_usd": 0.05947416,
+  "stop_reason": "end_turn",
+  "session_id": "01a126b7-ffed-7d12-a66f-25bfebeafee7",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a126b7-ffed-7d12-a66f-25bfebeafee7",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 2,
+      "write": 2,
+      "run_terminal_command": 1
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 -c 'import json; p=\\\"output.json\\\"; d=json.load(open(p)); assert set(d)=={\\\"chapters\\\",\\\"closing_line\\\"}; assert isinstance(d[\\\"chapters\\\"], list) and d[\\\"chapters\\\"]; assert all(set(c)=={\\\"timestamp\\\",\\\"title\\\"} and isinstance(c[\\\"timestamp\\\"], str) and isinstance(c[\\\"title\\\"], str) for c in d[\\\"chapters\\\"]); print(len(d[\\\"chapters\\\"]), \\\"chapters\\\"); print(\\\"ok\\\")'\",\"description\":\"Validate output.json shape\"}"
+    ],
+    "helper_invoked": false,
+    "read_skill": false,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 969
+}

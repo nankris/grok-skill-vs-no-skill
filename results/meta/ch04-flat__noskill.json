@@ -1,0 +1,49 @@
+{
+  "task_id": "ch04-flat",
+  "arm": "noskill",
+  "family": "chapters",
+  "label": "Bicycle flat repair",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 117.77158858700204,
+      "stderr_tail": "",
+      "raw": "results/raw/ch04-flat__noskill__try1.json"
+    }
+  ],
+  "wall_s": 117.77158858700204,
+  "wall_s_all_attempts": 117.77158858700204,
+  "usage": {
+    "input_tokens": 37628,
+    "cache_read_input_tokens": 33664,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 10154,
+    "reasoning_tokens": 9431,
+    "total_tokens": 81446
+  },
+  "num_turns": 4,
+  "total_cost_usd": 0.05202408,
+  "stop_reason": "end_turn",
+  "session_id": "01a126ba-5f5b-75f2-a568-e34a455bfc5a",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a126ba-5f5b-75f2-a568-e34a455bfc5a",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 2,
+      "write": 2
+    },
+    "bash_commands": [],
+    "helper_invoked": false,
+    "read_skill": false,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 694
+}

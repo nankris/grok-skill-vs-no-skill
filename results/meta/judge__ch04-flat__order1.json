@@ -1,0 +1,38 @@
+{
+  "task_id": "ch04-flat",
+  "order": 1,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 8,
+    "reason": "List A puts each repair step on the cue where the transcript starts it, including the 5 mm thorn, the 55 psi pump, the remount, the two-block test, and stowing the kit. List B is faithful and in order, but several titles start earlier than the tube coming out, the thorn, and the wheel going back on."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 69.0547813489975,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch04-flat__order1__try1.json"
+    }
+  ],
+  "wall_s": 69.0547813489975,
+  "usage": {
+    "input_tokens": 12722,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4732,
+    "reasoning_tokens": 4640,
+    "total_tokens": 18990
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01856536,
+  "session_id": "01a126cb-98ed-7851-b49a-5f084792873e",
+  "score_with": 8,
+  "score_noskill": 9
+}

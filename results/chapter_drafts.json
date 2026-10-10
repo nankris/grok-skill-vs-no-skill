@@ -1,0 +1,267 @@
+{
+  "ch01-booksale": {
+    "valid": true,
+    "chapters": [
+      {
+        "start": 0.0,
+        "label": "0:00",
+        "draft_title": "Table Saturday Sale",
+        "seconds": 56.05
+      },
+      {
+        "start": 56.05,
+        "label": "0:56",
+        "draft_title": "Book Books Fiction",
+        "seconds": 57.05
+      },
+      {
+        "start": 113.1,
+        "label": "1:53",
+        "draft_title": "Price Dollars Title",
+        "seconds": 57.05
+      },
+      {
+        "start": 170.15,
+        "label": "2:50",
+        "draft_title": "People Table Exit",
+        "seconds": 56.05
+      },
+      {
+        "start": 226.2,
+        "label": "3:46",
+        "draft_title": "Table Restock Books",
+        "seconds": 56.05
+      },
+      {
+        "start": 282.25,
+        "label": "4:42",
+        "draft_title": "Nonprofit Store Boxed",
+        "seconds": 27.7
+      },
+      {
+        "start": 309.95,
+        "label": "5:09",
+        "draft_title": "Recycling Moldy Read",
+        "seconds": 12.35
+      },
+      {
+        "start": 322.3,
+        "label": "5:22",
+        "draft_title": "Room's Reading Weekend",
+        "seconds": 13.0
+      }
+    ]
+  },
+  "ch02-faucet": {
+    "valid": true,
+    "chapters": [
+      {
+        "start": 0.0,
+        "label": "0:00",
+        "draft_title": "Since March Faucet",
+        "seconds": 14.35
+      },
+      {
+        "start": 14.35,
+        "label": "0:14",
+        "draft_title": "Halfway Stream Plumber",
+        "seconds": 41.7
+      },
+      {
+        "start": 56.05,
+        "label": "0:56",
+        "draft_title": "Wrench Comes Still",
+        "seconds": 56.05
+      },
+      {
+        "start": 112.1,
+        "label": "1:52",
+        "draft_title": "Stop Both Moved",
+        "seconds": 56.05
+      },
+      {
+        "start": 168.15,
+        "label": "2:48",
+        "draft_title": "Nuts Deck Threads",
+        "seconds": 57.05
+      },
+      {
+        "start": 225.2,
+        "label": "3:45",
+        "draft_title": "Hand Turn Goes",
+        "seconds": 57.05
+      },
+      {
+        "start": 282.25,
+        "label": "4:42",
+        "draft_title": "Watch Joint Drip",
+        "seconds": 40.05
+      },
+      {
+        "start": 322.3,
+        "label": "5:22",
+        "draft_title": "Dollar Trash Faucet",
+        "seconds": 13.0
+      }
+    ]
+  },
+  "ch03-radio": {
+    "valid": true,
+    "chapters": [
+      {
+        "start": 0.0,
+        "label": "0:00",
+        "draft_title": "Wednesday Campus Listening",
+        "seconds": 13.35
+      },
+      {
+        "start": 13.35,
+        "label": "0:13",
+        "draft_title": "Read Student Today's",
+        "seconds": 42.7
+      },
+      {
+        "start": 56.05,
+        "label": "0:56",
+        "draft_title": "Mina Union Poster",
+        "seconds": 58.05
+      },
+      {
+        "start": 114.1,
+        "label": "1:54",
+        "draft_title": "Notices Station Tags",
+        "seconds": 55.05
+      },
+      {
+        "start": 169.15,
+        "label": "2:49",
+        "draft_title": "Notice Fair Photo",
+        "seconds": 57.05
+      },
+      {
+        "start": 226.2,
+        "label": "3:46",
+        "draft_title": "Track Song Demo",
+        "seconds": 55.05
+      },
+      {
+        "start": 281.25,
+        "label": "4:41",
+        "draft_title": "Wednesday Same Week's",
+        "seconds": 13.35
+      },
+      {
+        "start": 294.6,
+        "label": "4:54",
+        "draft_title": "Light Clear Before",
+        "seconds": 36.7
+      }
+    ]
+  },
+  "ch04-flat": {
+    "valid": true,
+    "chapters": [
+      {
+        "start": 0.0,
+        "label": "0:00",
+        "draft_title": "Rear Walked Home",
+        "seconds": 14.35
+      },
+      {
+        "start": 14.35,
+        "label": "0:14",
+        "draft_title": "Rear Tire Upside",
+        "seconds": 13.35
+      },
+      {
+        "start": 27.7,
+        "label": "0:27",
+        "draft_title": "Hole Repair Camera",
+        "seconds": 28.35
+      },
+      {
+        "start": 56.05,
+        "label": "0:56",
+        "draft_title": "Wheel Come Brake",
+        "seconds": 56.05
+      },
+      {
+        "start": 112.1,
+        "label": "1:52",
+        "draft_title": "Tire Side Tube",
+        "seconds": 57.05
+      },
+      {
+        "start": 169.15,
+        "label": "2:49",
+        "draft_title": "Patch Tire Tube",
+        "seconds": 56.05
+      },
+      {
+        "start": 225.2,
+        "label": "3:45",
+        "draft_title": "Wheel Pump Number",
+        "seconds": 56.05
+      },
+      {
+        "start": 281.25,
+        "label": "4:41",
+        "draft_title": "Lock Test Hiss",
+        "seconds": 53.05
+      }
+    ]
+  },
+  "ch05-hike": {
+    "valid": true,
+    "chapters": [
+      {
+        "start": 0.0,
+        "label": "0:00",
+        "draft_title": "Card Loop Says",
+        "seconds": 14.35
+      },
+      {
+        "start": 14.35,
+        "label": "0:14",
+        "draft_title": "Packing Only Loop",
+        "seconds": 13.35
+      },
+      {
+        "start": 27.7,
+        "label": "0:27",
+        "draft_title": "Video Kitchen Nobody",
+        "seconds": 28.35
+      },
+      {
+        "start": 56.05,
+        "label": "0:56",
+        "draft_title": "Said Pace Asked",
+        "seconds": 55.05
+      },
+      {
+        "start": 111.1,
+        "label": "1:51",
+        "draft_title": "Liter Small Halfway",
+        "seconds": 56.05
+      },
+      {
+        "start": 167.15,
+        "label": "2:47",
+        "draft_title": "Trail Bringing Card",
+        "seconds": 55.05
+      },
+      {
+        "start": 222.2,
+        "label": "3:42",
+        "draft_title": "Rain Percent Forecast",
+        "seconds": 56.05
+      },
+      {
+        "start": 278.25,
+        "label": "4:38",
+        "draft_title": "Exit Station North",
+        "seconds": 53.05
+      }
+    ]
+  }
+}

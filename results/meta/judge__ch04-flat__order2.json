@@ -1,0 +1,38 @@
+{
+  "task_id": "ch04-flat",
+  "order": 2,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 8,
+    "score_b": 9,
+    "reason": "B’s timestamps sit on the real steps—wheel off, tube out, hiss, the 5 mm thorn, patch, 55 psi, wheel back, the two-block test, and stowing the kit—and the titles match those cues. A is faithful and in order, with usable jumps to the kitchen start, the thorn, the patch, 55 psi, and the test, while removal, reinflation, and reinstall share broader chapters."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 60.02443747600046,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch04-flat__order2__try1.json"
+    }
+  ],
+  "wall_s": 60.02443747600046,
+  "usage": {
+    "input_tokens": 8244,
+    "cache_read_input_tokens": 6016,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4493,
+    "reasoning_tokens": 4381,
+    "total_tokens": 18753
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01579436,
+  "session_id": "01a126cc-3e25-7e12-be81-ebe6318e4d33",
+  "score_with": 8,
+  "score_noskill": 9
+}

@@ -1,0 +1,38 @@
+{
+  "task_id": "ch02-faucet",
+  "order": 2,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 7,
+    "score_b": 9,
+    "reason": "B’s timestamps sit on the cues they name, including the 64-dollar faucet, the quarter-turn supply lines, the two-minute joint check, and the single weeping bead. A covers the main phases in order, but its 0:14 title calls that moment the 64-dollar swap while the transcript is still describing the sticking handle."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 51.50026171100035,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch02-faucet__order2__try1.json"
+    }
+  ],
+  "wall_s": 51.50026171100035,
+  "usage": {
+    "input_tokens": 12941,
+    "cache_read_input_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 3758,
+    "reasoning_tokens": 3669,
+    "total_tokens": 17979
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.0166838,
+  "session_id": "01a126ca-5188-7661-b10b-fc37f507be13",
+  "score_with": 7,
+  "score_noskill": 9
+}

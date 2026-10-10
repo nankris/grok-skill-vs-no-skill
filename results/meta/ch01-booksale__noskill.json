@@ -1,0 +1,49 @@
+{
+  "task_id": "ch01-booksale",
+  "arm": "noskill",
+  "family": "chapters",
+  "label": "Library book sale",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 88.78201971400267,
+      "stderr_tail": "",
+      "raw": "results/raw/ch01-booksale__noskill__try1.json"
+    }
+  ],
+  "wall_s": 88.78201971400267,
+  "wall_s_all_attempts": 88.78201971400267,
+  "usage": {
+    "input_tokens": 29018,
+    "cache_read_input_tokens": 40192,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 7817,
+    "reasoning_tokens": 7235,
+    "total_tokens": 77027
+  },
+  "num_turns": 4,
+  "total_cost_usd": 0.04251156,
+  "stop_reason": "end_turn",
+  "session_id": "01a126b4-bd23-77d1-b6b6-3025add98a78",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a126b4-bd23-77d1-b6b6-3025add98a78",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 2,
+      "write": 2
+    },
+    "bash_commands": [],
+    "helper_invoked": false,
+    "read_skill": false,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 576
+}

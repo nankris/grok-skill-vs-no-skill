@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg01-transcribe",
+  "order": 2,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 9,
+    "reason": "Both packages stay faithful to the single PlainScribe test, the 6:20 timing, the Dr Ibarra/Dr Barra mismatch, the three word errors, and the unchecked 45 minutes. A puts the one-test frame in the title while B puts the two-minute limit on the thumbnail, and those are equal tradeoffs."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 140.8064813460005,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg01-transcribe__order2__try1.json"
+    }
+  ],
+  "wall_s": 140.8064813460005,
+  "usage": {
+    "input_tokens": 12591,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 8361,
+    "reasoning_tokens": 8270,
+    "total_tokens": 22488
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.02587944,
+  "session_id": "01a126bf-ff11-7a02-aa6e-9df57789e3a4",
+  "score_with": 9,
+  "score_noskill": 9
+}

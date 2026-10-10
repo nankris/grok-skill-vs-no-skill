@@ -1,0 +1,52 @@
+{
+  "task_id": "ch05-hike",
+  "arm": "with",
+  "family": "chapters",
+  "label": "Weekend hike plan",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 108.55007795200072,
+      "stderr_tail": "",
+      "raw": "results/raw/ch05-hike__with__try1.json"
+    }
+  ],
+  "wall_s": 108.55007795200072,
+  "wall_s_all_attempts": 108.55007795200072,
+  "usage": {
+    "input_tokens": 36576,
+    "cache_read_input_tokens": 55424,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 9266,
+    "reasoning_tokens": 8544,
+    "total_tokens": 101266
+  },
+  "num_turns": 5,
+  "total_cost_usd": 0.0531964,
+  "stop_reason": "end_turn",
+  "session_id": "01a126bd-e02d-7343-9ac9-103314dad8a7",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a126bd-e02d-7343-9ac9-103314dad8a7",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 4,
+      "run_terminal_command": 1,
+      "write": 2
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 chapters.py transcript.srt --target 8 --json\",\"description\":\"Generate draft YouTube chapter boundaries\"}"
+    ],
+    "helper_invoked": true,
+    "read_skill": true,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 582
+}

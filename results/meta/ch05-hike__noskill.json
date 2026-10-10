@@ -1,0 +1,53 @@
+{
+  "task_id": "ch05-hike",
+  "arm": "noskill",
+  "family": "chapters",
+  "label": "Weekend hike plan",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 145.066297587,
+      "stderr_tail": "",
+      "raw": "results/raw/ch05-hike__noskill__try1.json"
+    }
+  ],
+  "wall_s": 145.066297587,
+  "wall_s_all_attempts": 145.066297587,
+  "usage": {
+    "input_tokens": 34668,
+    "cache_read_input_tokens": 91648,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 11576,
+    "reasoning_tokens": 10568,
+    "total_tokens": 137892
+  },
+  "num_turns": 6,
+  "total_cost_usd": 0.06276944,
+  "stop_reason": "end_turn",
+  "session_id": "01a126bc-2b59-7401-a481-1b3cff9146a1",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a126bc-2b59-7401-a481-1b3cff9146a1",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 2,
+      "write": 2,
+      "search_replace": 2,
+      "run_terminal_command": 1
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 -c \\\"import json; p=json.load(open('output.json')); assert set(p)=={'chapters','closing_line'}; assert all(set(c)=={'timestamp','title'} for c in p['chapters']); print(len(p['chapters'])); print(p['closing_line'])\\\"\",\"description\":\"Validate output.json shape and parse\"}"
+    ],
+    "helper_invoked": false,
+    "read_skill": false,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 803
+}

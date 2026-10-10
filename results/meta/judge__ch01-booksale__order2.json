@@ -1,0 +1,38 @@
+{
+  "task_id": "ch01-booksale",
+  "order": 2,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 7,
+    "reason": "Both lists use in-order timestamps on real topic shifts and stay faithful to the transcript. A is more usable because its titles cover checkout, restocking, Monday pickup, recycling, and the cash share, while B ends at the Sunday close and leaves the last minute under a title that only says selling stops."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 48.73647748499934,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch01-booksale__order2__try1.json"
+    }
+  ],
+  "wall_s": 48.73647748499934,
+  "usage": {
+    "input_tokens": 12624,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 3250,
+    "reasoning_tokens": 3170,
+    "total_tokens": 17410
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01547544,
+  "session_id": "01a126c9-9328-7b60-a946-418630b963b1",
+  "score_with": 9,
+  "score_noskill": 7
+}

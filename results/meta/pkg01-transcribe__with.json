@@ -1,0 +1,54 @@
+{
+  "task_id": "pkg01-transcribe",
+  "arm": "with",
+  "family": "package",
+  "label": "Laptop transcription test",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 317.00927071299884,
+      "stderr_tail": "",
+      "raw": "results/raw/pkg01-transcribe__with__try1.json"
+    }
+  ],
+  "wall_s": 317.00927071299884,
+  "wall_s_all_attempts": 317.00927071299884,
+  "usage": {
+    "input_tokens": 49623,
+    "cache_read_input_tokens": 155648,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 26207,
+    "reasoning_tokens": 23355,
+    "total_tokens": 231478
+  },
+  "num_turns": 7,
+  "total_cost_usd": 0.11366608,
+  "stop_reason": "end_turn",
+  "session_id": "01a12698-aa48-7df0-988f-4c0d9bcf6447",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a12698-aa48-7df0-988f-4c0d9bcf6447",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 3,
+      "run_terminal_command": 3,
+      "write": 2
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 title.py --title \\\"Did PlainScribe Earn Trust in 6:20?\\\" --thumb \\\"1 NAME WRONG\\\" --json && python3 title.py --title \\\"PlainScribe Wrote Dr Barra in 2 Minutes\\\" --thumb \\\"6:20 TOTAL\\\" --json && python3 title.py --title \\\"I Timed One PlainScribe Test at 6:20\\\" --thumb \\\"45 UNSCORED\\\" --json && python3 title.py --title \\\"47-Minute Lecture Finished in 6:20\\\" --thumb \\\"DR BARRA\\\" --json && python3 title.py --title \\\"2 Minutes Checked, 1 Name Was Wrong\\\" --thumb \\\"6:20 TOTAL\\\" --json && python3 title.py --title \\\"A 2020 Laptop, 16 GB, and PlainScribe\\\" --thumb \\\"6:20 DONE\\\" --json && python3 title.py --title \\\"PlainScribe on Battery Took 6:20\\\" --thumb \\\"1 NAME WRONG\\\" --json && python3 title.py --title \\\"3 Word Errors in a 2-Minute Slice\\\" --thumb \\\"DR BARRA\\\" --json && pyt",
+      "{\"command\":\"python3 title.py --title \\\"One PlainScribe Test: 47 Minutes, 6:20\\\" --thumb \\\"1 NAME WRONG\\\" && python3 title.py --title \\\"PlainScribe Took 6:20 for 47 Minutes\\\" --thumb \\\"1 NAME WRONG\\\" && python3 title.py --title \\\"One PlainScribe Test Took 6:20\\\" --thumb \\\"1 NAME WRONG\\\" && python3 title.py --title \\\"PlainScribe: 47 Minutes in 6:20\\\" --thumb \\\"1 NAME WRONG\\\"\",\"description\":\"Lint finalist title and thumbnail pairs\"}",
+      "{\"command\":\"python3 -c '\\nimport json, re\\np=\\\"output.json\\\"\\nd=json.load(open(p))\\nassert set(d)=={\\\"candidates\\\",\\\"winner\\\",\\\"closing_line\\\"}\\nassert set(d[\\\"winner\\\"])=={\\\"title\\\",\\\"thumbnail_text\\\",\\\"thumbnail_brief\\\",\\\"description\\\"}\\nfor c in d[\\\"candidates\\\"]:\\n    assert set(c)=={\\\"title\\\",\\\"thumbnail_text\\\"}\\nsrc=open(\\\"TASK.md\\\").read()\\nsrc_digits=set(re.findall(r\\\"\\\\d+\\\", src))\\nblob=json.dumps(d)\\nout_digits=set(re.findall(r\\\"\\\\d+\\\", blob))\\nprint(\\\"source digits\\\", sorted(src_digits, key=int))\\nprint(\\\"output digits\\\", sorted(out_digits, key=int))\\nprint(\\\"extra\\\", out_digits-src_digits)\\nprint(\\\"winner\\\", d[\\\"winner\\\"][\\\"title\\\"])\\nprint(\\\"n candidates\\\", len(d[\\\"candidates\\\"]))\\nprint(\\\"closing\\\", d[\\\"closing_line\\\"])\\n'\\npython3 title.py --title \\\"One PlainScribe Test: 47 "
+    ],
+    "helper_invoked": true,
+    "read_skill": true,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 1524
+}

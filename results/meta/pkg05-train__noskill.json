@@ -1,0 +1,52 @@
+{
+  "task_id": "pkg05-train",
+  "arm": "noskill",
+  "family": "package",
+  "label": "Lisbon to Porto by train",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 138.7451984290019,
+      "stderr_tail": "",
+      "raw": "results/raw/pkg05-train__noskill__try1.json"
+    }
+  ],
+  "wall_s": 138.7451984290019,
+  "wall_s_all_attempts": 138.7451984290019,
+  "usage": {
+    "input_tokens": 30639,
+    "cache_read_input_tokens": 63744,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 9984,
+    "reasoning_tokens": 7854,
+    "total_tokens": 104367
+  },
+  "num_turns": 5,
+  "total_cost_usd": 0.05203836,
+  "stop_reason": "end_turn",
+  "session_id": "01a126a7-a449-7053-8ebe-6d98ccf2fe2c",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a126a7-a449-7053-8ebe-6d98ccf2fe2c",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 1,
+      "write": 2,
+      "run_terminal_command": 1
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 -c '\\nimport json, re\\nsrc = open(\\\"TASK.md\\\").read()\\ndata = json.load(open(\\\"output.json\\\"))\\nassert set(data) == {\\\"candidates\\\", \\\"winner\\\", \\\"closing_line\\\"}\\nassert isinstance(data[\\\"candidates\\\"], list) and len(data[\\\"candidates\\\"]) >= 1\\nw = data[\\\"winner\\\"]\\nassert set(w) == {\\\"title\\\", \\\"thumbnail_text\\\", \\\"thumbnail_brief\\\", \\\"description\\\"}\\nfor c in data[\\\"candidates\\\"]:\\n    assert set(c) == {\\\"title\\\", \\\"thumbnail_text\\\"}\\n    assert isinstance(c[\\\"title\\\"], str) and c[\\\"title\\\"]\\n    assert isinstance(c[\\\"thumbnail_text\\\"], str) and c[\\\"thumbnail_text\\\"]\\n# winner title must be one of the candidates\\ntitles = [c[\\\"title\\\"] for c in data[\\\"candidates\\\"]]\\nassert w[\\\"title\\\"] in titles\\n# digits: every digit sequence in output should appear in source\\nblob"
+    ],
+    "helper_invoked": false,
+    "read_skill": false,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 1548
+}

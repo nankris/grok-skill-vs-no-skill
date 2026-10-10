@@ -216,7 +216,20 @@ def summarize(rows, judge):
         "delta_score": bootstrap_paired(score_diffs),
         "same_slot_both_orders": same_slot,
         "slot_comparable": slot_known,
+        "cost_usd": None,
+        "wall_s": None,
+        "n_calls": 0,
     }
+    costs, walls = [], []
+    for r in jrows:
+        for order in r.get("orders") or []:
+            if isinstance(order.get("total_cost_usd"), (int, float)):
+                costs.append(float(order["total_cost_usd"]))
+            if isinstance(order.get("wall_s"), (int, float)):
+                walls.append(float(order["wall_s"]))
+    judge_summary["n_calls"] = len(costs)
+    judge_summary["cost_usd"] = float(sum(costs)) if costs else None
+    judge_summary["wall_s"] = float(sum(walls)) if walls else None
     deltas["judge_score"] = judge_summary["delta_score"]
 
     checks = {}
@@ -372,6 +385,7 @@ def save_charts(summary):
     ax.set_ylim(0, 1.08)
     ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _p: f"{int(round(100*v))}%"))
     fig.tight_layout()
+    fig.subplots_adjust(bottom=0.22)
     path = IMAGES / "pass_rates.png"
     fig.savefig(path)
     plt.close(fig)
@@ -425,8 +439,9 @@ def save_charts(summary):
         ax.set_xlim(0.5, 10.5)
         ax.set_title(f"Per-task judge score (n={len(tasks)} compared)")
         style_ax(ax)
-        ax.legend(frameon=False, loc="lower right")
+        ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=2)
         fig.tight_layout()
+        fig.subplots_adjust(bottom=0.2)
         path = IMAGES / "per_task_scores.png"
         fig.savefig(path)
         plt.close(fig)
@@ -479,7 +494,7 @@ def _grouped(ax, labels, series, ylabel, title):
     ax.set_xticks(x, labels)
     ax.set_ylabel(ylabel)
     ax.set_title(title)
-    ax.legend(frameon=False)
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=2)
     style_ax(ax)
 
 
@@ -517,22 +532,35 @@ def fmt_mean(stat, digits=1) -> str:
     return f"{stat['mean']:.{digits}f} (95% CI {stat['lo']:.{digits}f} to {stat['hi']:.{digits}f}, n={stat['n']})"
 
 
+def _fmt_delta_num(value, *, pp: bool, unit: str) -> str:
+    if pp or unit == " s":
+        return f"{value:.1f}"
+    if unit == " tokens":
+        return f"{value:,.0f}"
+    if unit == " USD":
+        return f"{value:.4f}"
+    if unit == " points":
+        return f"{value:.2f}"
+    return f"{value:.3g}"
+
+
 def delta_sentence(label, stat, unit, *, pp=False) -> str:
     if not stat or stat.get("mean") is None:
         return f"{label}: no paired numbers."
     mag = 100 * stat["mean"] if pp else stat["mean"]
     lo = 100 * stat["lo"] if pp else stat["lo"]
     hi = 100 * stat["hi"] if pp else stat["hi"]
-    if stat["mean"] > 0:
-        direction = "higher"
-    elif stat["mean"] < 0:
-        direction = "lower"
-    else:
-        direction = "the same"
     zero = "The interval excludes 0." if excludes_zero(stat) else "The interval includes 0."
-    shown = f"{abs(mag):.1f}" if pp or unit == " s" else f"{abs(mag):.3g}"
-    lo_s = f"{lo:.1f}" if pp or unit == " s" else f"{lo:.3g}"
-    hi_s = f"{hi:.1f}" if pp or unit == " s" else f"{hi:.3g}"
+    lo_s = _fmt_delta_num(lo, pp=pp, unit=unit)
+    hi_s = _fmt_delta_num(hi, pp=pp, unit=unit)
+    if stat["mean"] == 0:
+        shown = _fmt_delta_num(0, pp=pp, unit=unit)
+        return (
+            f"{label}: the paired difference (with minus without) is {shown}{unit} "
+            f"(95% bootstrap CI {lo_s} to {hi_s}, n={stat['n']}). {zero}"
+        )
+    direction = "higher" if stat["mean"] > 0 else "lower"
+    shown = _fmt_delta_num(abs(mag), pp=pp, unit=unit)
     return (
         f"{label}: with SKILL.md the paired difference (with minus without) is "
         f"{direction} by {shown}{unit} "
@@ -564,7 +592,7 @@ def render_readme(summary, env, charts) -> str:
     j = summary["judge"]
     d = summary["deltas"]
     models = ", ".join(summary["observed_models"]) or "not recorded"
-    mem = env.get("meminfo_first", "")
+    mem = " ".join((env.get("meminfo_first") or "").split())
     lines = []
     lines.append("# Does a SKILL.md file change Grok's packaging work?")
     lines.append("")
@@ -610,7 +638,8 @@ def render_readme(summary, env, charts) -> str:
     if j["n_compared"]:
         lines.append(
             f"Blinded judge, n = {j['n_compared']} tasks with both orders scored"
-            f" ({j['n_skipped']} skipped): SKILL.md wins {j['wins_with']}, no-skill wins {j['wins_noskill']}, ties {j['ties']}. "
+            f" ({j['n_skipped']} skipped): no-skill wins {j['wins_noskill']}, SKILL.md wins {j['wins_with']}, ties {j['ties']}. "
+            f"No-skill win rate {fmt_rate(j['win_rate_noskill'])}. "
             f"SKILL.md win rate {fmt_rate(j['win_rate_with'])}. "
             f"Mean score no-skill {fmt_mean(j['mean_noskill'], 2)}, with SKILL.md {fmt_mean(j['mean_with'], 2)}."
         )
@@ -624,7 +653,24 @@ def render_readme(summary, env, charts) -> str:
     else:
         lines.append("No judge comparison was available.")
     lines.append("")
-    lines.append("Skill-derived checks ask for things the skill file demands (ten candidate titles, a three-word thumbnail, a closing question, 3–5 word chapter titles). A higher skill-derived pass rate is partly the model following instructions it was handed. Generic checks do not include those rules. The judge did not see the skill text.")
+    lines.append("Skill-derived checks ask for things the skill file demands (ten candidate titles, a three-word thumbnail, a closing question, 3–5 word chapter titles). A higher skill-derived pass rate means the model followed instructions it was handed. Generic checks do not include those rules. The judge did not see the skill text. On this run the skill-rule pass rate and the judge score move in opposite directions.")
+    lines.append("")
+    pkg_checks = summary["checks"].get("package", {}).get("skill", {})
+    ch_checks = summary["checks"].get("chapters", {}).get("skill", {})
+    if pkg_checks and ch_checks:
+        def kn(stat):
+            if not stat or stat.get("n") in (None, 0):
+                return "n/a"
+            return f"{stat['k']}/{stat['n']}"
+        lines.append(
+            "Where the skill-rule gap comes from, by check: "
+            f"ten candidate titles {kn(pkg_checks.get('ten_candidates', {}).get('noskill'))} without vs {kn(pkg_checks.get('ten_candidates', {}).get('with'))} with; "
+            f"package closing question {kn(pkg_checks.get('closing_phrase', {}).get('noskill'))} vs {kn(pkg_checks.get('closing_phrase', {}).get('with'))}; "
+            f"`title.py` content flags clear {kn(pkg_checks.get('title_py_clean', {}).get('noskill'))} vs {kn(pkg_checks.get('title_py_clean', {}).get('with'))}; "
+            f"thumbnail at most 3 words {kn(pkg_checks.get('thumb_le_3', {}).get('noskill'))} vs {kn(pkg_checks.get('thumb_le_3', {}).get('with'))}; "
+            f"chapter titles of 3–5 words {kn(ch_checks.get('titles_3_to_5_words', {}).get('noskill'))} vs {kn(ch_checks.get('titles_3_to_5_words', {}).get('with'))}; "
+            f"chapter closing question {kn(ch_checks.get('closing_phrase', {}).get('noskill'))} vs {kn(ch_checks.get('closing_phrase', {}).get('with'))}."
+        )
     lines.append("")
     lines.append("## Charts")
     lines.append("")
@@ -710,7 +756,13 @@ def render_readme(summary, env, charts) -> str:
     lines.append(f"- Model flag: `{env.get('model_flag', 'grok-4.7')}`. Response model ids: {models}.")
     lines.append(f"- Python: {env.get('python', 'unknown')}")
     lines.append(f"- Machine: {env.get('platform', 'unknown')}, CPUs {env.get('cpus', 'unknown')}, {mem}")
-    lines.append(f"- Tasks: {fam}. Package tasks use `skills/yt-package`. Chapter tasks use `skills/yt-chapters` plus `skills/yt-edit/deadair.py`, which `chapters.py` imports.")
+    fam_txt = ", ".join(f"{count} {name}" for name, count in fam.items())
+    lines.append(f"- Tasks: {fam_txt}. Package tasks use `skills/yt-package`. Chapter tasks use `skills/yt-chapters` plus `skills/yt-edit/deadair.py`, which `chapters.py` imports.")
+    if j.get("cost_usd") is not None:
+        lines.append(
+            f"- Judge overhead, not included in the arm table: {j['n_calls']} calls, "
+            f"{j['wall_s']:.0f} s of call time, ${j['cost_usd']:.4f} reported by the CLI."
+        )
     lines.append("- One generation per arm. Judge: two orders per task, seed 20261010. Bootstrap: 10,000 resamples, seed 20261010. Wilson intervals use z = 1.96.")
     lines.append("- Generation budget: timeout 600 s, max 16 turns, one retry on CLI failure, at most 2 calls in parallel. Judge: max 3 turns, web search off, subagents off, tools disallowed.")
     lines.append("- The private voice file the skill mentions was not provided. Reads of `/home` and `~` were denied.")
@@ -721,7 +773,8 @@ def render_readme(summary, env, charts) -> str:
     lines.append("- Skill-derived checks are written from these two skill files, so they are an easier target for the arm that was told to follow them.")
     lines.append("- Both arms still receive Grok's ordinary system prompt and the same output schema. The treatment is the skill file, the helper, and the sentence that says to follow the file.")
     lines.append("- Total tokens include a large shared prompt and cache reads. Output tokens and wall time are the fairer cost comparisons. Cost is what the CLI reported (`total_cost_usd`), not an invoice I recomputed.")
-    lines.append("- The judge is another Grok call. It is blinded to arm and to the skill text, and the order swap is there because position bias is real. It is not a human rater.")
+    lines.append("- The judge is another Grok call. It is blinded to arm and to the skill text, and the order swap is there because position bias is real. It is not a human rater. Reasons are in `results/judge.json`.")
+    lines.append("- Generic checks and boundary recall saturated: both arms already produced valid YouTube structure on these briefs. A pass rate of 10/10 does not mean the check was hard.")
     lines.append("- A title can fail the skill linter and still be a good title. `title.py` and `SKILL.md` disagree on a few rules. That is written up in `issues-found/001-skill-linter-mismatches.md`.")
     lines.append("")
     lines.append("## Reproduce")

@@ -1,0 +1,35 @@
+{
+  "seed": 20261010,
+  "tasks": {
+    "pkg01-transcribe": {
+      "skill_is_a_on_first": false
+    },
+    "pkg02-sourdough": {
+      "skill_is_a_on_first": true
+    },
+    "pkg03-tomatoes": {
+      "skill_is_a_on_first": true
+    },
+    "pkg04-barbell": {
+      "skill_is_a_on_first": false
+    },
+    "pkg05-train": {
+      "skill_is_a_on_first": false
+    },
+    "ch01-booksale": {
+      "skill_is_a_on_first": false
+    },
+    "ch02-faucet": {
+      "skill_is_a_on_first": false
+    },
+    "ch03-radio": {
+      "skill_is_a_on_first": false
+    },
+    "ch04-flat": {
+      "skill_is_a_on_first": false
+    },
+    "ch05-hike": {
+      "skill_is_a_on_first": true
+    }
+  }
+}

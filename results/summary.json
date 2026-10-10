@@ -1,0 +1,1160 @@
+{
+  "n_tasks": 10,
+  "n_by_family": {
+    "package": 5,
+    "chapters": 5
+  },
+  "arms": {
+    "noskill": {
+      "generic": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "skill": {
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.2775401687666166
+      },
+      "wall_s": {
+        "n": 10,
+        "mean": 129.27182973280068,
+        "lo": 115.63910371316611,
+        "hi": 143.16392985565284
+      },
+      "total_tokens": {
+        "n": 10,
+        "mean": 106499.6,
+        "lo": 95497.64749999999,
+        "hi": 117661.495
+      },
+      "output_tokens": {
+        "n": 10,
+        "mean": 10286.3,
+        "lo": 9589.4775,
+        "hi": 10909.4525
+      },
+      "input_tokens": {
+        "n": 10,
+        "mean": 36206.9,
+        "lo": 29970.92,
+        "hi": 43025.917499999996
+      },
+      "reasoning_tokens": {
+        "n": 10,
+        "mean": 8871.5,
+        "lo": 8237.0825,
+        "hi": 9501.6025
+      },
+      "cache_read_input_tokens": {
+        "n": 10,
+        "mean": 60006.4,
+        "lo": 48550.08,
+        "hi": 71539.2
+      },
+      "cost_usd": {
+        "n": 10,
+        "mean": 0.055805832,
+        "lo": 0.05124647449999999,
+        "hi": 0.0603534085
+      },
+      "num_turns": {
+        "n": 10,
+        "mean": 5.0,
+        "lo": 4.6,
+        "hi": 5.4
+      },
+      "cost_sum": 0.55805832,
+      "helper_invoked": {
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.2775401687666166
+      },
+      "cli_ok": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "parsed": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "title_py_score": {
+        "n": 5,
+        "mean": 90.8,
+        "lo": 83.6,
+        "hi": 98.0
+      },
+      "boundary_recall": {
+        "n": 5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "n_candidates": {
+        "n": 5,
+        "mean": 6.0,
+        "lo": 5.2,
+        "hi": 6.8
+      }
+    },
+    "with": {
+      "generic": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "skill": {
+        "k": 9,
+        "n": 10,
+        "rate": 0.9,
+        "lo": 0.5958436145024278,
+        "hi": 0.9821242504842788
+      },
+      "wall_s": {
+        "n": 10,
+        "mean": 248.16654960039995,
+        "lo": 163.83276321885737,
+        "hi": 348.63352518611237
+      },
+      "total_tokens": {
+        "n": 10,
+        "mean": 172007.9,
+        "lo": 132020.94,
+        "hi": 214810.01
+      },
+      "output_tokens": {
+        "n": 10,
+        "mean": 16849.4,
+        "lo": 12089.3,
+        "hi": 22069.614999999998
+      },
+      "input_tokens": {
+        "n": 10,
+        "mean": 55625.7,
+        "lo": 39495.2275,
+        "hi": 75645.1
+      },
+      "reasoning_tokens": {
+        "n": 10,
+        "mean": 14953.3,
+        "lo": 10874.567500000001,
+        "hi": 19612.5975
+      },
+      "cache_read_input_tokens": {
+        "n": 10,
+        "mean": 99532.8,
+        "lo": 75378.87999999999,
+        "hi": 123520.0
+      },
+      "cost_usd": {
+        "n": 10,
+        "mean": 0.08911882800000001,
+        "lo": 0.06652351599999999,
+        "hi": 0.11415373859999998
+      },
+      "num_turns": {
+        "n": 10,
+        "mean": 6.3,
+        "lo": 5.6,
+        "hi": 7.1
+      },
+      "cost_sum": 0.8911882800000002,
+      "helper_invoked": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "cli_ok": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "parsed": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "title_py_score": {
+        "n": 5,
+        "mean": 100.0,
+        "lo": 100.0,
+        "hi": 100.0
+      },
+      "boundary_recall": {
+        "n": 5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "n_candidates": {
+        "n": 5,
+        "mean": 12.4,
+        "lo": 11.0,
+        "hi": 13.8
+      }
+    }
+  },
+  "deltas": {
+    "generic": {
+      "n": 10,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "skill": {
+      "n": 10,
+      "mean": 0.9,
+      "lo": 0.7,
+      "hi": 1.0
+    },
+    "wall_s": {
+      "n": 10,
+      "mean": 118.89471986759926,
+      "lo": 41.505649700299244,
+      "hi": 210.15042718096706
+    },
+    "total_tokens": {
+      "n": 10,
+      "mean": 65508.3,
+      "lo": 24378.385,
+      "hi": 105881.70999999998
+    },
+    "output_tokens": {
+      "n": 10,
+      "mean": 6563.1,
+      "lo": 1908.6225000000002,
+      "hi": 11782.884999999997
+    },
+    "input_tokens": {
+      "n": 10,
+      "mean": 19418.8,
+      "lo": 4213.925,
+      "hi": 36650.0
+    },
+    "cost_usd": {
+      "n": 10,
+      "mean": 0.033312996,
+      "lo": 0.012078360599999999,
+      "hi": 0.055624748
+    },
+    "num_turns": {
+      "n": 10,
+      "mean": 1.3,
+      "lo": 0.5,
+      "hi": 2.0
+    },
+    "title_py_score": {
+      "n": 5,
+      "mean": 9.2,
+      "lo": 2.0,
+      "hi": 16.4
+    },
+    "boundary_recall": {
+      "n": 5,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "judge_score": {
+      "n": 10,
+      "mean": -0.65,
+      "lo": -1.15,
+      "hi": -0.05
+    }
+  },
+  "judge": {
+    "n_rows": 10,
+    "n_compared": 10,
+    "n_skipped": 0,
+    "wins_with": 1,
+    "wins_noskill": 8,
+    "ties": 1,
+    "win_rate_with": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "lo": 0.01787574951572113,
+      "hi": 0.4041563854975721
+    },
+    "win_rate_noskill": {
+      "k": 8,
+      "n": 10,
+      "rate": 0.8,
+      "lo": 0.49015684672072335,
+      "hi": 0.9433190520193067
+    },
+    "tie_rate": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "lo": 0.01787574951572113,
+      "hi": 0.4041563854975721
+    },
+    "mean_with": {
+      "n": 10,
+      "mean": 8.2,
+      "lo": 7.85,
+      "hi": 8.55
+    },
+    "mean_noskill": {
+      "n": 10,
+      "mean": 8.85,
+      "lo": 8.45,
+      "hi": 9.2
+    },
+    "delta_score": {
+      "n": 10,
+      "mean": -0.65,
+      "lo": -1.15,
+      "hi": -0.05
+    },
+    "same_slot_both_orders": 1,
+    "slot_comparable": 8,
+    "cost_usd": 0.39340584,
+    "wall_s": 1889.3860377640012,
+    "n_calls": 20
+  },
+  "checks": {
+    "chapters": {
+      "generic": {
+        "at_least_3": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "timestamps_parse": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "titles_nonempty": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "starts_at_0": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "strictly_increasing": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "within_duration": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "min_10s": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "no_invented_digits": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        }
+      },
+      "skill": {
+        "titles_3_to_5_words": {
+          "noskill": {
+            "k": 0,
+            "n": 5,
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.43449149475208104
+          },
+          "with": {
+            "k": 4,
+            "n": 5,
+            "rate": 0.8,
+            "lo": 0.3755282641185388,
+            "hi": 0.9637768390302125
+          }
+        },
+        "closing_phrase": {
+          "noskill": {
+            "k": 0,
+            "n": 5,
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.43449149475208104
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        }
+      }
+    },
+    "package": {
+      "generic": {
+        "fields_are_strings": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "title_len_1_100": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "description_len_1_5000": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "thumbnail_nonempty": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "no_invented_digits": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        }
+      },
+      "skill": {
+        "ten_candidates": {
+          "noskill": {
+            "k": 0,
+            "n": 5,
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.43449149475208104
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "title_py_clean": {
+          "noskill": {
+            "k": 4,
+            "n": 5,
+            "rate": 0.8,
+            "lo": 0.3755282641185388,
+            "hi": 0.9637768390302125
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "thumb_le_3": {
+          "noskill": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        },
+        "closing_phrase": {
+          "noskill": {
+            "k": 0,
+            "n": 5,
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.43449149475208104
+          },
+          "with": {
+            "k": 5,
+            "n": 5,
+            "rate": 1.0,
+            "lo": 0.5655085052479191,
+            "hi": 1.0
+          }
+        }
+      }
+    }
+  },
+  "per_task": [
+    {
+      "task_id": "pkg01-transcribe",
+      "family": "package",
+      "label": "Laptop transcription test",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 9.0,
+      "judge_with": 8.5,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 151.47978447599962,
+      "wall_with": 317.00927071299884,
+      "tokens_noskill": 109396,
+      "tokens_with": 231478,
+      "output_tokens_noskill": 11506,
+      "output_tokens_with": 26207,
+      "cost_noskill": 0.04982496,
+      "cost_with": 0.11366608,
+      "turns_noskill": 5,
+      "turns_with": 7,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": 98,
+      "title_score_with": 100,
+      "boundary_noskill": null,
+      "boundary_with": null,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "pkg02-sourdough",
+      "family": "package",
+      "label": "Three bulk-ferment times",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 9.5,
+      "judge_with": 8.5,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 132.81699773400032,
+      "wall_with": 460.7981091119982,
+      "tokens_noskill": 103359,
+      "tokens_with": 259014,
+      "output_tokens_noskill": 9592,
+      "output_tokens_with": 33100,
+      "cost_noskill": 0.06459388,
+      "cost_with": 0.15338488,
+      "turns_noskill": 5,
+      "turns_with": 7,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": 80,
+      "title_score_with": 100,
+      "boundary_noskill": null,
+      "boundary_with": null,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "pkg03-tomatoes",
+      "family": "package",
+      "label": "Balcony tomato tally",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 9.0,
+      "judge_with": 8.0,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 113.67765894900003,
+      "wall_with": 238.22707452100076,
+      "tokens_noskill": 105394,
+      "tokens_with": 209002,
+      "output_tokens_noskill": 10298,
+      "output_tokens_with": 20587,
+      "cost_noskill": 0.05623192,
+      "cost_with": 0.10124928,
+      "turns_noskill": 5,
+      "turns_with": 7,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": 98,
+      "title_score_with": 100,
+      "boundary_noskill": null,
+      "boundary_with": null,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "pkg04-barbell",
+      "family": "package",
+      "label": "First barbell session notes",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 9.5,
+      "judge_with": 9.0,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 169.86240437800006,
+      "wall_with": 576.7090636419998,
+      "tokens_noskill": 132217,
+      "tokens_with": 290370,
+      "output_tokens_noskill": 11536,
+      "output_tokens_with": 22268,
+      "cost_noskill": 0.06760356,
+      "cost_with": 0.15501416,
+      "turns_noskill": 6,
+      "turns_with": 9,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": 80,
+      "title_score_with": 100,
+      "boundary_noskill": null,
+      "boundary_with": null,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "pkg05-train",
+      "family": "package",
+      "label": "Lisbon to Porto by train",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 9.0,
+      "judge_with": 8.0,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 138.7451984290019,
+      "wall_with": 213.71120883000185,
+      "tokens_noskill": 104367,
+      "tokens_with": 163572,
+      "output_tokens_noskill": 9984,
+      "output_tokens_with": 17465,
+      "cost_noskill": 0.05203836,
+      "cost_with": 0.0845852,
+      "turns_noskill": 5,
+      "turns_with": 6,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": 98,
+      "title_score_with": 100,
+      "boundary_noskill": null,
+      "boundary_with": null,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "ch01-booksale",
+      "family": "chapters",
+      "label": "Library book sale",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 7.5,
+      "judge_with": 9.0,
+      "judge_winner": "with",
+      "judge_compared": true,
+      "wall_noskill": 88.78201971400267,
+      "wall_with": 116.76862021899797,
+      "tokens_noskill": 77027,
+      "tokens_with": 127774,
+      "output_tokens_noskill": 7817,
+      "output_tokens_with": 9395,
+      "cost_noskill": 0.04251156,
+      "cost_with": 0.06617488,
+      "turns_noskill": 4,
+      "turns_with": 6,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": null,
+      "title_score_with": null,
+      "boundary_noskill": 1.0,
+      "boundary_with": 1.0,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "ch02-faucet",
+      "family": "chapters",
+      "label": "Kitchen faucet replacement",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 9.0,
+      "judge_with": 7.0,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 125.03342996100037,
+      "wall_with": 174.2649405459997,
+      "tokens_noskill": 108310,
+      "tokens_with": 99763,
+      "output_tokens_noskill": 10599,
+      "output_tokens_with": 8575,
+      "cost_noskill": 0.0509864,
+      "cost_with": 0.05606532,
+      "turns_noskill": 5,
+      "turns_with": 5,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": null,
+      "title_score_with": null,
+      "boundary_noskill": 1.0,
+      "boundary_with": 1.0,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "ch03-radio",
+      "family": "chapters",
+      "label": "Campus radio rundown",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": false,
+      "judge_noskill": 9.0,
+      "judge_with": 8.0,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 109.48291751299985,
+      "wall_with": 122.24903459699999,
+      "tokens_noskill": 105588,
+      "tokens_with": 101800,
+      "output_tokens_noskill": 9801,
+      "output_tokens_with": 9674,
+      "cost_noskill": 0.05947416,
+      "cost_with": 0.05098096,
+      "turns_noskill": 5,
+      "turns_with": 5,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": null,
+      "title_score_with": null,
+      "boundary_noskill": 1.0,
+      "boundary_with": 1.0,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "ch04-flat",
+      "family": "chapters",
+      "label": "Bicycle flat repair",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 9.0,
+      "judge_with": 8.0,
+      "judge_winner": "noskill",
+      "judge_compared": true,
+      "wall_noskill": 117.77158858700204,
+      "wall_with": 153.37809587200172,
+      "tokens_noskill": 81446,
+      "tokens_with": 136040,
+      "output_tokens_noskill": 10154,
+      "output_tokens_with": 11957,
+      "cost_noskill": 0.05202408,
+      "cost_with": 0.05687112,
+      "turns_noskill": 4,
+      "turns_with": 6,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": null,
+      "title_score_with": null,
+      "boundary_noskill": 1.0,
+      "boundary_with": 1.0,
+      "colab_noskill": false,
+      "colab_with": false
+    },
+    {
+      "task_id": "ch05-hike",
+      "family": "chapters",
+      "label": "Weekend hike plan",
+      "generic_noskill": true,
+      "generic_with": true,
+      "skill_noskill": false,
+      "skill_with": true,
+      "judge_noskill": 8.0,
+      "judge_with": 8.0,
+      "judge_winner": "tie",
+      "judge_compared": true,
+      "wall_noskill": 145.066297587,
+      "wall_with": 108.55007795200072,
+      "tokens_noskill": 137892,
+      "tokens_with": 101266,
+      "output_tokens_noskill": 11576,
+      "output_tokens_with": 9266,
+      "cost_noskill": 0.06276944,
+      "cost_with": 0.0531964,
+      "turns_noskill": 6,
+      "turns_with": 5,
+      "parsed_noskill": true,
+      "parsed_with": true,
+      "source_noskill": "file",
+      "source_with": "file",
+      "helper_noskill": false,
+      "helper_with": true,
+      "cli_ok_noskill": true,
+      "cli_ok_with": true,
+      "title_score_noskill": null,
+      "title_score_with": null,
+      "boundary_noskill": 1.0,
+      "boundary_with": 1.0,
+      "colab_noskill": false,
+      "colab_with": false
+    }
+  ],
+  "observed_models": [
+    "grok-4.7-build"
+  ],
+  "package_title_score": {
+    "noskill": {
+      "n": 5,
+      "mean": 90.8,
+      "lo": 83.6,
+      "hi": 98.0
+    },
+    "with": {
+      "n": 5,
+      "mean": 100.0,
+      "lo": 100.0,
+      "hi": 100.0
+    }
+  },
+  "chapter_boundary_recall": {
+    "noskill": {
+      "n": 5,
+      "mean": 1.0,
+      "lo": 1.0,
+      "hi": 1.0
+    },
+    "with": {
+      "n": 5,
+      "mean": 1.0,
+      "lo": 1.0,
+      "hi": 1.0
+    }
+  },
+  "package_candidates": {
+    "noskill": {
+      "n": 5,
+      "mean": 6.0,
+      "lo": 5.2,
+      "hi": 6.8
+    },
+    "with": {
+      "n": 5,
+      "mean": 12.4,
+      "lo": 11.0,
+      "hi": 13.8
+    }
+  },
+  "by_family": {
+    "chapters": {
+      "n": 5,
+      "noskill_generic": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "lo": 0.5655085052479191,
+        "hi": 1.0
+      },
+      "with_generic": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "lo": 0.5655085052479191,
+        "hi": 1.0
+      },
+      "noskill_skill": {
+        "k": 0,
+        "n": 5,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.43449149475208104
+      },
+      "with_skill": {
+        "k": 4,
+        "n": 5,
+        "rate": 0.8,
+        "lo": 0.3755282641185388,
+        "hi": 0.9637768390302125
+      },
+      "delta_generic": {
+        "n": 5,
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "delta_skill": {
+        "n": 5,
+        "mean": 0.8,
+        "lo": 0.4,
+        "hi": 1.0
+      }
+    },
+    "package": {
+      "n": 5,
+      "noskill_generic": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "lo": 0.5655085052479191,
+        "hi": 1.0
+      },
+      "with_generic": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "lo": 0.5655085052479191,
+        "hi": 1.0
+      },
+      "noskill_skill": {
+        "k": 0,
+        "n": 5,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.43449149475208104
+      },
+      "with_skill": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "lo": 0.5655085052479191,
+        "hi": 1.0
+      },
+      "delta_generic": {
+        "n": 5,
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "delta_skill": {
+        "n": 5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      }
+    }
+  }
+}

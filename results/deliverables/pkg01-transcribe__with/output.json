@@ -1,0 +1,67 @@
+{
+  "candidates": [
+    {
+      "title": "One PlainScribe Test: 47 Minutes, 6:20",
+      "thumbnail_text": "1 NAME WRONG"
+    },
+    {
+      "title": "PlainScribe Took 6:20 for 47 Minutes",
+      "thumbnail_text": "1 NAME WRONG"
+    },
+    {
+      "title": "One PlainScribe Test Took 6:20",
+      "thumbnail_text": "1 NAME WRONG"
+    },
+    {
+      "title": "PlainScribe: 47 Minutes in 6:20",
+      "thumbnail_text": "1 NAME WRONG"
+    },
+    {
+      "title": "Did PlainScribe Earn Trust in 6:20?",
+      "thumbnail_text": "1 NAME WRONG"
+    },
+    {
+      "title": "PlainScribe Wrote Dr Barra in 2 Minutes",
+      "thumbnail_text": "6:20 TOTAL"
+    },
+    {
+      "title": "I Timed One PlainScribe Test at 6:20",
+      "thumbnail_text": "45 UNSCORED"
+    },
+    {
+      "title": "47-Minute Lecture Finished in 6:20",
+      "thumbnail_text": "DR BARRA"
+    },
+    {
+      "title": "2 Minutes Checked, 1 Name Was Wrong",
+      "thumbnail_text": "6:20 TOTAL"
+    },
+    {
+      "title": "A 2020 Laptop, 16 GB, and PlainScribe",
+      "thumbnail_text": "6:20 DONE"
+    },
+    {
+      "title": "PlainScribe on Battery Took 6:20",
+      "thumbnail_text": "1 NAME WRONG"
+    },
+    {
+      "title": "3 Word Errors in a 2-Minute Slice",
+      "thumbnail_text": "DR BARRA"
+    },
+    {
+      "title": "One 47-Minute File, Scored for 2 Minutes",
+      "thumbnail_text": "6:20 TOTAL"
+    },
+    {
+      "title": "Local Transcript in 6:20 on 16 GB",
+      "thumbnail_text": "NAME WRONG"
+    }
+  ],
+  "winner": {
+    "title": "One PlainScribe Test: 47 Minutes, 6:20",
+    "thumbnail_text": "1 NAME WRONG",
+    "thumbnail_brief": "Faceless. Expression is the mismatch: the lecture line Dr Ibarra beside the bad transcript line Dr Barra, with Barra marked so the mistake reads at a glance. Framing is a tight crop on those two lines, the words 1 NAME WRONG in the largest type, and the timer only as a small edge detail. Background is a near-black field, the desktop app dimmed flat, so the white correct line and a yellow wrong name hold contrast at feed size.",
+    "description": "This is one test of PlainScribe, a local transcription app. I ran it on a 2020 laptop with 16 GB of RAM, on battery, with nothing else heavy running.\n\nThe source audio was a 47-minute lecture I already had. I did not record that lecture for this video. PlainScribe finished the whole file in 6 minutes 20 seconds (6:20).\n\nI checked the first 2 minutes of the transcript by ear against the audio. The lecture introduction says Dr Ibarra. PlainScribe wrote Dr Barra. That is 1 name error. In that same 2-minute slice I also marked 3 other small word errors: a repeated \"the\", a missed \"not\", and \"neural\" written as \"neutral\".\n\nI did not score the other 45 minutes. I did not try a second lecture. I did not compare PlainScribe with any cloud tool.\n\nOn screen: the desktop app, the file name, a timer, and the Dr Ibarra line side by side with the bad transcript line."
+  },
+  "closing_line": "ship it, or change it?"
+}

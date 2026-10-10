@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg02-sourdough",
+  "order": 2,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 8,
+    "reason": "A is the stronger publishable package: the title, 4/6/8 thumbnail labels, kitchen framing with the labeled bowls, and description all show the same three-loaf bulk test, the 6-hour loaf to repeat, and what was not tested. B stays faithful in the title and description, but the thumbnail text only sells the open center slice and the brief swaps the kitchen for a dark empty surface."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 382.9653211269979,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg02-sourdough__order2__try1.json"
+    }
+  ],
+  "wall_s": 382.9653211269979,
+  "usage": {
+    "input_tokens": 12581,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4404,
+    "reasoning_tokens": 4301,
+    "total_tokens": 18521
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01780036,
+  "session_id": "01a126c2-2521-7162-ab81-58b84ac64c0e",
+  "score_with": 8,
+  "score_noskill": 9
+}

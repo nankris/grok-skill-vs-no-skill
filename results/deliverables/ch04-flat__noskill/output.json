@@ -1,0 +1,49 @@
+{
+  "chapters": [
+    {
+      "timestamp": "0:00",
+      "title": "Rear wheel went soft"
+    },
+    {
+      "timestamp": "0:56",
+      "title": "Take the wheel off"
+    },
+    {
+      "timestamp": "1:36",
+      "title": "Get the tube out"
+    },
+    {
+      "timestamp": "1:52",
+      "title": "Listen for the hiss"
+    },
+    {
+      "timestamp": "2:06",
+      "title": "Thorn about 5 mm"
+    },
+    {
+      "timestamp": "2:49",
+      "title": "Patch the tube"
+    },
+    {
+      "timestamp": "3:16",
+      "title": "The hiss is gone"
+    },
+    {
+      "timestamp": "3:45",
+      "title": "Pump to 55 psi"
+    },
+    {
+      "timestamp": "4:12",
+      "title": "Put the wheel back"
+    },
+    {
+      "timestamp": "4:41",
+      "title": "Test the same two blocks"
+    },
+    {
+      "timestamp": "5:21",
+      "title": "Patch kit back under the seat"
+    }
+  ],
+  "closing_line": "These marks follow the repair from the soft rear wheel to the patch kit going back under the seat."
+}

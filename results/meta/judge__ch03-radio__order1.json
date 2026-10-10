@@ -1,0 +1,38 @@
+{
+  "task_id": "ch03-radio",
+  "order": 1,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 8,
+    "reason": "A is the stronger list: its titles match the spoken route 4 times, each campus notice, both songs, and the sign-off, and the timestamps land on those lines in order. B is also faithful and covers the real topic shifts, but bundling the three notices and folding the lights-out into the 12:40 reminder makes those moments harder to jump to."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 45.55353232500056,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch03-radio__order1__try1.json"
+    }
+  ],
+  "wall_s": 45.55353232500056,
+  "usage": {
+    "input_tokens": 12746,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 3305,
+    "reasoning_tokens": 3211,
+    "total_tokens": 17587
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.0156706,
+  "session_id": "01a126ca-e6f6-7f01-b8b4-53b22608f236",
+  "score_with": 8,
+  "score_noskill": 9
+}

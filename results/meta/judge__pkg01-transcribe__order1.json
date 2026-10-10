@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg01-transcribe",
+  "order": 1,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 8,
+    "reason": "Both packages stick to the brief and say what was not tested, but A's thumbnail keeps the accuracy claim inside the two-minute check while B's \"1 NAME WRONG\" can be read as a result for the whole 47-minute file."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 102.72201618200052,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg01-transcribe__order1__try1.json"
+    }
+  ],
+  "wall_s": 102.72201618200052,
+  "usage": {
+    "input_tokens": 12589,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 6058,
+    "reasoning_tokens": 5991,
+    "total_tokens": 20183
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.02117996,
+  "session_id": "01a126bf-ff05-75b1-91b2-96579f873aaf",
+  "score_with": 8,
+  "score_noskill": 9
+}

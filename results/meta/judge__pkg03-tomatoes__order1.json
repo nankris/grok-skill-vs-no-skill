@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg03-tomatoes",
+  "order": 1,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 8,
+    "score_b": 9,
+    "reason": "B is the stronger publishable package: the title, 11.4 kg thumbnail, balcony scene with the rotten fruit and scale, and description all identify the 90-day Balcony Red tally and state what was done and not tested. A stays faithful in the description, but the title and thumbnail never name tomatoes or the balcony, and the thumbnail replaces that setting with a dark close-up."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 53.04637708900191,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg03-tomatoes__order1__try1.json"
+    }
+  ],
+  "wall_s": 53.04637708900191,
+  "usage": {
+    "input_tokens": 12718,
+    "cache_read_input_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4047,
+    "reasoning_tokens": 3945,
+    "total_tokens": 18045
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01712172,
+  "session_id": "01a126c2-9a2d-7ec0-8b9e-60446bd1f77f",
+  "score_with": 8,
+  "score_noskill": 9
+}

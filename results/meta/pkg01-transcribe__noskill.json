@@ -1,0 +1,52 @@
+{
+  "task_id": "pkg01-transcribe",
+  "arm": "noskill",
+  "family": "package",
+  "label": "Laptop transcription test",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 151.47978447599962,
+      "stderr_tail": "",
+      "raw": "results/raw/pkg01-transcribe__noskill__try1.json"
+    }
+  ],
+  "wall_s": 151.47978447599962,
+  "wall_s_all_attempts": 151.47978447599962,
+  "usage": {
+    "input_tokens": 19042,
+    "cache_read_input_tokens": 78848,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 11506,
+    "reasoning_tokens": 9545,
+    "total_tokens": 109396
+  },
+  "num_turns": 5,
+  "total_cost_usd": 0.04982496,
+  "stop_reason": "end_turn",
+  "session_id": "01a12698-aa55-7733-bf68-843212ad5144",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a12698-aa55-7733-bf68-843212ad5144",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 1,
+      "write": 2,
+      "run_terminal_command": 1
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 -c \\\"\\nimport json\\np='/tmp/skill-vs-no-skill-work/pkg01-transcribe__noskill/output.json'\\nwith open(p) as f:\\n    data=json.load(f)\\nprint('keys', list(data.keys()))\\nprint('n_candidates', len(data['candidates']))\\nassert data['winner']['title'] in [c['title'] for c in data['candidates']]\\n# digits\\nimport re\\ntext=json.dumps(data)\\nnums=set(re.findall(r'\\\\d+', text))\\nprint('number tokens', sorted(nums, key=lambda s: (len(s), s)))\\nsrc=open('/tmp/skill-vs-no-skill-work/pkg01-transcribe__noskill/TASK.md').read()\\nsrc_nums=set(re.findall(r'\\\\d+', src))\\nprint('source number tokens', sorted(src_nums, key=lambda s: (len(s), s)))\\nextra=nums-src_nums\\nprint('extra', extra)\\n\\\"\\n\",\"description\":\"Validate JSON and check digits against source\"}"
+    ],
+    "helper_invoked": false,
+    "read_skill": false,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 1041
+}

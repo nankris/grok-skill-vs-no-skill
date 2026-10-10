@@ -1,0 +1,38 @@
+{
+  "task_id": "ch05-hike",
+  "order": 2,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 8,
+    "reason": "A’s titles name the route stats, group rules, gear, food, forecast, and meetup with figures taken from the transcript, on boundaries that match the main topic changes. B is faithful and also marks the out-and-back and planning-table shifts, but several titles are too general to scan as easily."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 96.3523019680033,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch05-hike__order2__try1.json"
+    }
+  ],
+  "wall_s": 96.3523019680033,
+  "usage": {
+    "input_tokens": 12730,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 6635,
+    "reasoning_tokens": 6554,
+    "total_tokens": 20901
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.02245292,
+  "session_id": "01a126cd-289d-7f51-8f0d-59485324c839",
+  "score_with": 8,
+  "score_noskill": 9
+}

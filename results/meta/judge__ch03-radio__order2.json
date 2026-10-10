@@ -1,0 +1,38 @@
+{
+  "task_id": "ch03-radio",
+  "order": 2,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 8,
+    "score_b": 9,
+    "reason": "B lets a viewer jump to Mina Shah, the route 4 correction (12:40, not 1:10), each campus notice, and the moment the studio light goes off, with timestamps on those cues. A is faithful and in order across the main segments, but it collapses the three notices into one vague title and starts the sign-off on the repeated bus time."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 74.59538681899721,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch03-radio__order2__try1.json"
+    }
+  ],
+  "wall_s": 74.59538681899721,
+  "usage": {
+    "input_tokens": 12743,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 5083,
+    "reasoning_tokens": 4989,
+    "total_tokens": 19362
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01929568,
+  "session_id": "01a126cb-1ab8-7cd2-95fc-231ec7c92136",
+  "score_with": 8,
+  "score_noskill": 9
+}

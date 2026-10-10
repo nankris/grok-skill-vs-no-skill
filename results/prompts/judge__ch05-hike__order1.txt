@@ -1,0 +1,139 @@
+You are comparing two YouTube chapter lists for the same transcript. They are labeled A and B. The label order is random. Do not prefer A because it is listed first.
+
+Score only the chapter list. Do not reward a fixed word count or a catchphrase. Those are not part of this rubric.
+
+Score each list from 1 to 10 as an integer. 10 means a viewer could skip to the right part of this video. 1 means the list does not match the transcript.
+
+Use these criteria, together, as one score:
+- Faithful to the transcript. Titles match what is said. No invented events or numbers.
+- Coverage. The list follows the real shifts of topic, without dumping the whole video into one chapter.
+- Scannable. A viewer can choose a section from the title.
+- Usable timestamps. They are in order and land on the video the transcript describes.
+
+Return JSON only, with integer score_a, integer score_b, and a one- or two-sentence reason. The higher score is the better list. Equal scores mean they are equally good.
+
+Do not use tools. Do not browse. Reply with the JSON object only.
+
+SOURCE:
+# Chapter task
+
+Write YouTube chapters for this video.
+
+The timestamped transcript is `transcript.srt`. The video begins at the first cue and ends at the last cue.
+
+Use only what the transcript says. If you use a digit, copy it from the transcript. Do not calculate a new figure. Do not look anything up. This transcript is synthetic.
+
+
+1
+00:00:00,000 --> 00:00:14,000
+The plan is the ridge loop. The map card says 7.4 km with 180 m of climb.
+
+2
+00:00:14,350 --> 00:00:27,350
+It is an out-and-back only if the ridge is closed. The loop is the plan we are packing for.
+
+3
+00:00:27,700 --> 00:00:39,700
+I have walked it once in dry weather. This video is the plan for Saturday, filmed on Thursday.
+
+4
+00:00:40,050 --> 00:00:52,050
+Nobody is on the trail in this video. This is the kitchen table and the map.
+
+5
+00:00:56,050 --> 00:01:09,050
+Six people said yes. Two of them have not hiked this loop before.
+
+6
+00:01:09,400 --> 00:01:22,400
+We are not bringing dogs. One person asked, and the group already said no.
+
+7
+00:01:22,750 --> 00:01:34,750
+The slowest pace sets the pace. We agreed on that in the chat, and I am repeating it here.
+
+8
+00:01:35,100 --> 00:01:47,100
+If someone cancels Friday, we still go. We do not need all 6 to start.
+
+9
+00:01:51,100 --> 00:02:05,100
+Each person carries at least 1 liter of water. I am bringing 2 liters because I drink fast.
+
+10
+00:02:05,450 --> 00:02:18,450
+Layers: a wind shirt. The ridge is exposed and the trees stop halfway up.
+
+11
+00:02:18,800 --> 00:02:30,800
+Shoes with tread, not the city sneakers from last time. I am showing the pair I will wear.
+
+12
+00:02:31,150 --> 00:02:43,150
+A small light stays in the bag even though we plan to be down before dark.
+
+13
+00:02:47,150 --> 00:03:00,150
+Lunch is shared and cold. No stoves. The fire rules on this ridge do not allow them anyway.
+
+14
+00:03:00,500 --> 00:03:13,500
+I am bringing oranges and a loaf to split. Other people are bringing cheese and nuts.
+
+15
+00:03:13,850 --> 00:03:25,850
+No plan to buy food on the trail. There is no shop at the trailhead.
+
+16
+00:03:26,200 --> 00:03:38,200
+Snacks stay in a bag we can close. The map card mentions crows at the summit bench.
+
+17
+00:03:42,200 --> 00:03:56,200
+The forecast for Saturday is a high of 17 C, wind on the ridge, and a 20 percent chance of rain.
+
+18
+00:03:56,550 --> 00:04:09,550
+20 percent is not zero, so the wind shirt is also the rain layer. We are not bringing umbrellas.
+
+19
+00:04:09,900 --> 00:04:21,900
+If the morning update shows storms, we cancel in the group chat before 6:30.
+
+20
+00:04:22,250 --> 00:04:34,250
+I am reading the forecast off my phone on the table. I am not guessing a number.
+
+21
+00:04:38,250 --> 00:04:52,250
+Meeting point is the station north exit at 7:15. The train we want leaves at 7:28.
+
+22
+00:04:52,600 --> 00:05:05,600
+From the station it is one stop to the trailhead village, then a 10-minute walk to the signboard.
+
+23
+00:05:05,950 --> 00:05:17,950
+I will wait at the north exit until 7:20 and then go through the gate.
+
+24
+00:05:18,300 --> 00:05:31,300
+That is the whole plan: ridge loop, 6 people, station north exit, 7:15.
+
+A:
+0:00 The Ridge Loop Plan
+0:14 Out and Back If Closed
+0:27 Saturday Plan on the Table
+0:56 Six People, Slowest Pace
+1:51 Water, Shirt, Shoes, Light
+2:47 Cold Lunch, No Stoves
+3:42 Forecast and When We Cancel
+4:38 North Exit at 7:15
+
+B:
+0:00 Ridge loop: 7.4 km and 180 m of climb
+0:56 Six people, no dogs, and the pace
+1:51 At least 1 liter of water, a wind shirt, shoes with tread, and a light
+2:47 Shared cold lunch and no stoves
+3:42 Saturday high of 17 C, 20 percent chance of rain; cancel before 6:30 if storms
+4:38 Station north exit at 7:15

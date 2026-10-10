@@ -1,0 +1,38 @@
+{
+  "task_id": "ch01-booksale",
+  "order": 1,
+  "skill_is_a": false,
+  "ok": true,
+  "scores": {
+    "score_a": 8,
+    "score_b": 9,
+    "reason": "Both lists are faithful and land on real topic breaks, but B lets a viewer jump to Monday pickup, the recycling bin, and the reading room’s cash share. A folds those ending shifts into one stop-selling chapter and names several spans only by their first line."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 66.6399712880011,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__ch01-booksale__order1__try1.json"
+    }
+  ],
+  "wall_s": 66.6399712880011,
+  "usage": {
+    "input_tokens": 12884,
+    "cache_read_input_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4605,
+    "reasoning_tokens": 4534,
+    "total_tokens": 18769
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01837292,
+  "session_id": "01a126c8-8ed9-7fa3-b923-23a5e4dfd54a",
+  "score_with": 9,
+  "score_noskill": 8
+}

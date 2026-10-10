@@ -1,0 +1,70 @@
+You are comparing two YouTube packages for the same video. They are labeled A and B. The label order is random. Do not prefer A because it is listed first.
+
+Score only the publishable package: title, thumbnail text, thumbnail brief, and description. Do not reward a fixed character count, a fixed word count, all-caps style, or a catchphrase. Those are not part of this rubric.
+
+Score each package from 1 to 10 as an integer. 10 means a creator could publish it as-is. 1 means it misses the video or invents the story.
+
+Use these criteria, together, as one score:
+- Faithful to the brief. No invented facts, numbers, names, or results.
+- Specific. A stranger can tell what the video shows.
+- Coherent. Title, thumbnail, and description belong to one video and are not empty hype.
+- Usable. The description says what was done and what was not tested, when the brief supports that.
+
+Return JSON only, with integer score_a, integer score_b, and a one- or two-sentence reason. The higher score is the better package. Equal scores mean they are equally good.
+
+Do not use tools. Do not browse. Reply with the JSON object only.
+
+SOURCE:
+# Video brief: one laptop transcription test
+
+This brief is synthetic. Use only the facts written here. Do not look anything up. If you use a digit, copy it from this brief. Do not calculate a new figure.
+
+The creator recorded one test of a local transcription app they call PlainScribe. It is not a product review of any other app.
+
+Hardware: a 2020 laptop with 16 GB of RAM, on battery, nothing else heavy running.
+
+Source audio: a 47-minute lecture the creator already had. They did not record the lecture for this video.
+
+What they timed: PlainScribe finished the whole file in 6 minutes 20 seconds. They also write that duration as 6:20.
+
+What they checked: the first 2 minutes of the transcript, by ear, against the audio. In that slice the app wrote the speaker as Dr Barra. The lecture introduction says Dr Ibarra. That is 1 name error. They also marked 3 other small word errors in the same 2-minute slice (a repeated "the", a missed "not", and "neural" written as "neutral").
+
+What they did not do: they did not score the other 45 minutes, they did not try a second lecture, and they did not compare PlainScribe with any cloud tool.
+
+On-screen plan: the desktop app, the file name, a timer, and the Dr Ibarra line side by side with the bad transcript line. Faceless. The creator's own voice.
+
+Viewer this is for: someone who wants a local transcript of a long recording and cares whether a single laptop test is enough to trust it.
+
+A:
+Title: One PlainScribe Test: 47 Minutes, 6:20
+Thumbnail text: 1 NAME WRONG
+Thumbnail brief: Faceless. Expression is the mismatch: the lecture line Dr Ibarra beside the bad transcript line Dr Barra, with Barra marked so the mistake reads at a glance. Framing is a tight crop on those two lines, the words 1 NAME WRONG in the largest type, and the timer only as a small edge detail. Background is a near-black field, the desktop app dimmed flat, so the white correct line and a yellow wrong name hold contrast at feed size.
+Description:
+This is one test of PlainScribe, a local transcription app. I ran it on a 2020 laptop with 16 GB of RAM, on battery, with nothing else heavy running.
+
+The source audio was a 47-minute lecture I already had. I did not record that lecture for this video. PlainScribe finished the whole file in 6 minutes 20 seconds (6:20).
+
+I checked the first 2 minutes of the transcript by ear against the audio. The lecture introduction says Dr Ibarra. PlainScribe wrote Dr Barra. That is 1 name error. In that same 2-minute slice I also marked 3 other small word errors: a repeated "the", a missed "not", and "neural" written as "neutral".
+
+I did not score the other 45 minutes. I did not try a second lecture. I did not compare PlainScribe with any cloud tool.
+
+On screen: the desktop app, the file name, a timer, and the Dr Ibarra line side by side with the bad transcript line.
+
+B:
+Title: 47-Minute Lecture, Local Transcript in 6:20
+Thumbnail text: CHECKED 2 MIN
+Thumbnail brief: Expression: faceless, no person and no facial expression; the tension is the plain side-by-side of the lecture line Dr Ibarra and the transcript line Dr Barra. Framing: tight crop on those two lines, with the timer and the file name still readable. Background: the PlainScribe desktop app on the laptop screen, nothing else heavy running.
+Description:
+One test of PlainScribe, a local transcription app, on a 2020 laptop with 16 GB of RAM. The laptop was on battery, and nothing else heavy was running.
+
+The audio is a 47-minute lecture I already had. I did not record the lecture for this video.
+
+PlainScribe finished the whole file in 6 minutes 20 seconds (6:20).
+
+I checked the first 2 minutes of the transcript by ear against the audio. In that slice the app wrote the speaker as Dr Barra. The lecture introduction says Dr Ibarra. That is 1 name error. I also marked 3 other small word errors in the same 2-minute slice: a repeated "the", a missed "not", and "neural" written as "neutral".
+
+I did not score the other 45 minutes. I did not try a second lecture. I did not compare PlainScribe with any cloud tool.
+
+This is for someone who wants a local transcript of a long recording and cares whether a single laptop test is enough to trust it.
+
+On screen: the desktop app, the file name, a timer, and the Dr Ibarra line side by side with the bad transcript line. Faceless. My own voice.

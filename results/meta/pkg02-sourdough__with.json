@@ -1,0 +1,53 @@
+{
+  "task_id": "pkg02-sourdough",
+  "arm": "with",
+  "family": "package",
+  "label": "Three bulk-ferment times",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 460.7981091119982,
+      "stderr_tail": "",
+      "raw": "results/raw/pkg02-sourdough__with__try1.json"
+    }
+  ],
+  "wall_s": 460.7981091119982,
+  "wall_s_all_attempts": 460.7981091119982,
+  "usage": {
+    "input_tokens": 93050,
+    "cache_read_input_tokens": 132864,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 33100,
+    "reasoning_tokens": 29905,
+    "total_tokens": 259014
+  },
+  "num_turns": 7,
+  "total_cost_usd": 0.15338488,
+  "stop_reason": "end_turn",
+  "session_id": "01a1269e-04b9-7c02-b44b-ed5e4d2f9885",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a1269e-04b9-7c02-b44b-ed5e4d2f9885",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 5,
+      "run_terminal_command": 3
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 title.py --title \\\"4-Hour Bulk Dense, 8-Hour Spread\\\" --thumb \\\"SPRING AT 6\\\" && python3 title.py --title \\\"Repeat the 6-Hour Bulk at 24 C\\\" --thumb \\\"OPEN CENTER SLICE\\\" && python3 title.py --title \\\"3 Loaves, Bulk at 4, 6, and 8 Hours\\\" --thumb \\\"REPEAT THE MIDDLE\\\" && python3 title.py --title \\\"Same 72% Hydration, Bulk 4, 6, 8\\\" --thumb \\\"KEEP THE MIDDLE\\\" && python3 title.py --title \\\"One Starter, 3 Loaves at 24 C\\\" --thumb \\\"4, 6, 8\\\" && python3 title.py --title \\\"Saturday Bake at 4, 6, and 8 Hours\\\" --thumb \\\"OPEN CENTER SLICE\\\" && python3 title.py --title \\\"6 Hours Gave the Open Center Crumb\\\" --thumb \\\"ENDS WENT WRONG\\\" && python3 title.py --title \\\"Only Bulk Changed: 4, 6, and 8\\\" --thumb \\\"MIDDLE ONE SPRANG\\\" && python3 title.py --title \\\"Score Barely Opened A",
+      "{\"command\":\"python3 title.py --title \\\"24 C: 4-Hour Bulk Dense, 8-Hour Spread\\\" --thumb \\\"SPRING AT 6\\\" && python3 title.py --title \\\"Bulk at 24 C: Dense at 4, Spread at 8\\\" --thumb \\\"SPRING AT 6\\\" && python3 title.py --title \\\"4-Hour Bulk Dense, 8-Hour Spread, 24 C\\\" --thumb \\\"SPRING AT 6\\\"\",\"description\":\"Lint refined winner title pairings\"}",
+      "{\"command\":\"python3 << 'PY'\\nimport json\\nfrom pathlib import Path\\n\\ndata = {\\n  \\\"candidates\\\": [\\n    {\\\"title\\\": \\\"4-Hour Bulk Dense, 8-Hour Spread\\\", \\\"thumbnail_text\\\": \\\"SPRING AT 6\\\"},\\n    {\\\"title\\\": \\\"Repeat the 6-Hour Bulk at 24 C\\\", \\\"thumbnail_text\\\": \\\"OPEN CENTER SLICE\\\"},\\n    {\\\"title\\\": \\\"3 Loaves, Bulk at 4, 6, and 8 Hours\\\", \\\"thumbnail_text\\\": \\\"REPEAT THE MIDDLE\\\"},\\n    {\\\"title\\\": \\\"Same 72% Hydration, Bulk 4, 6, 8\\\", \\\"thumbnail_text\\\": \\\"KEEP THE MIDDLE\\\"},\\n    {\\\"title\\\": \\\"One Starter, 3 Loaves at 24 C\\\", \\\"thumbnail_text\\\": \\\"4, 6, 8\\\"},\\n    {\\\"title\\\": \\\"Saturday Bake at 4, 6, and 8 Hours\\\", \\\"thumbnail_text\\\": \\\"OPEN CENTER SLICE\\\"},\\n    {\\\"title\\\": \\\"6 Hours Gave the Open Center Crumb\\\", \\\"thumbnail_text\\\": \\\"ENDS WENT WRONG\\\"},\\n    {\\\"title\\\": \\\"Only B"
+    ],
+    "helper_invoked": true,
+    "read_skill": true,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 3247
+}

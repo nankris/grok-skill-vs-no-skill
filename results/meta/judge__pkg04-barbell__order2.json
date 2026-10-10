@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg04-barbell",
+  "order": 2,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 8,
+    "score_b": 9,
+    "reason": "B scores higher because its title, knee-collapse thumbnail, and description form one first-session story and still include the 40/30/50 kg sets, the 48 minutes, the mid-foot cue, and what was not tested. A is faithful and specific about the three loads, with the first-day context left mainly to the thumbnail and description."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 105.81171771400113,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg04-barbell__order2__try1.json"
+    }
+  ],
+  "wall_s": 105.81171771400113,
+  "usage": {
+    "input_tokens": 12430,
+    "cache_read_input_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 7477,
+    "reasoning_tokens": 7386,
+    "total_tokens": 21443
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.0239666,
+  "session_id": "01a126c5-f8ad-7661-9d07-a3d4cd890659",
+  "score_with": 8,
+  "score_noskill": 9
+}

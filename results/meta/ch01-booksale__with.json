@@ -1,0 +1,53 @@
+{
+  "task_id": "ch01-booksale",
+  "arm": "with",
+  "family": "chapters",
+  "label": "Library book sale",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 116.76862021899797,
+      "stderr_tail": "",
+      "raw": "results/raw/ch01-booksale__with__try1.json"
+    }
+  ],
+  "wall_s": 116.76862021899797,
+  "wall_s_all_attempts": 116.76862021899797,
+  "usage": {
+    "input_tokens": 52715,
+    "cache_read_input_tokens": 65664,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 9395,
+    "reasoning_tokens": 8544,
+    "total_tokens": 127774
+  },
+  "num_turns": 6,
+  "total_cost_usd": 0.06617488,
+  "stop_reason": "end_turn",
+  "session_id": "01a126b5-ee81-7e51-9a64-e1e1795dce33",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a126b5-ee81-7e51-9a64-e1e1795dce33",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 4,
+      "run_terminal_command": 2,
+      "write": 2
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 chapters.py transcript.srt --target 8 --json\",\"description\":\"Generate draft YouTube chapters from transcript\"}",
+      "{\"command\":\"python3 -c \\\"import json; p=json.load(open('output.json')); assert p['chapters'][0]['timestamp'] in ('0:00','00:00'); assert len(p['chapters'])>=3; print(len(p['chapters']), 'chapters');\\n[print(c['timestamp'], c['title'], len(c['title'].split())) for c in p['chapters']]; print(repr(p['closing_line']))\\\"\",\"description\":\"Validate chapter JSON shape and word counts\"}"
+    ],
+    "helper_invoked": true,
+    "read_skill": true,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 643
+}

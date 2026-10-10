@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg02-sourdough",
+  "order": 1,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 9,
+    "score_b": 10,
+    "reason": "Both packages stay faithful to the three bulk times, the bake, the loaf results, and the limits. B is stronger because the title, the 4/6/8 thumbnail labels, the kitchen bowls, and the description together show the comparison, the 6-hour loaf to repeat, and what is on screen, while A’s thumbnail text only highlights the open center slice."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 68.0642116329982,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg02-sourdough__order1__try1.json"
+    }
+  ],
+  "wall_s": 68.0642116329982,
+  "usage": {
+    "input_tokens": 12836,
+    "cache_read_input_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 5001,
+    "reasoning_tokens": 4907,
+    "total_tokens": 19117
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.01914812,
+  "session_id": "01a126c1-9048-7813-b718-3c8aca94f121",
+  "score_with": 9,
+  "score_noskill": 10
+}

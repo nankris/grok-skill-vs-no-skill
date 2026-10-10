@@ -1,0 +1,38 @@
+{
+  "task_id": "pkg05-train",
+  "order": 2,
+  "skill_is_a": true,
+  "ok": true,
+  "scores": {
+    "score_a": 8,
+    "score_b": 9,
+    "reason": "Both packages stay faithful to the brief, including the 31.90-euro fare, the 6-minute delay, the Tagus–hills–Douro order, and what was not tested. B is more specific as a set because the title names the Intercidades and the fare, while A’s title leaves the currency, the service, and the view less explicit."
+  },
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 105.40603561500029,
+      "stderr_tail": "",
+      "raw": "results/raw/judge__pkg05-train__order2__try1.json"
+    }
+  ],
+  "wall_s": 105.40603561500029,
+  "usage": {
+    "input_tokens": 12758,
+    "cache_read_input_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 6622,
+    "reasoning_tokens": 6527,
+    "total_tokens": 20660
+  },
+  "num_turns": 1,
+  "total_cost_usd": 0.02240192,
+  "session_id": "01a126c7-fd08-7462-8f0b-e38c279e8071",
+  "score_with": 8,
+  "score_noskill": 9
+}

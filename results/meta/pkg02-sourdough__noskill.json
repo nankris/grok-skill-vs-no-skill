@@ -1,0 +1,52 @@
+{
+  "task_id": "pkg02-sourdough",
+  "arm": "noskill",
+  "family": "package",
+  "label": "Three bulk-ferment times",
+  "cli_ok": true,
+  "n_attempts": 1,
+  "attempts": [
+    {
+      "try": 1,
+      "ok": true,
+      "returncode": 0,
+      "timed_out": false,
+      "wall_s": 132.81699773400032,
+      "stderr_tail": "",
+      "raw": "results/raw/pkg02-sourdough__noskill__try1.json"
+    }
+  ],
+  "wall_s": 132.81699773400032,
+  "wall_s_all_attempts": 132.81699773400032,
+  "usage": {
+    "input_tokens": 57031,
+    "cache_read_input_tokens": 36736,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 9592,
+    "reasoning_tokens": 7726,
+    "total_tokens": 103359
+  },
+  "num_turns": 5,
+  "total_cost_usd": 0.06459388,
+  "stop_reason": "end_turn",
+  "session_id": "01a1269e-04b9-7791-901a-e4370c5fef5c",
+  "observed_model": "grok-4.7-build",
+  "deliverable_source": "file",
+  "tool_use": {
+    "session_id": "01a1269e-04b9-7791-901a-e4370c5fef5c",
+    "tool_counts": {
+      "list_dir": 1,
+      "read_file": 1,
+      "write": 2,
+      "run_terminal_command": 1
+    },
+    "bash_commands": [
+      "{\"command\":\"python3 -c \\\"import json; p='/tmp/skill-vs-no-skill-work/pkg02-sourdough__noskill/output.json'; d=json.load(open(p)); assert set(d)=={'candidates','winner','closing_line'}; assert all(set(c)=={'title','thumbnail_text'} for c in d['candidates']); w=d['winner']; assert set(w)=={'title','thumbnail_text','thumbnail_brief','description'}; assert any(c['title']==w['title'] for c in d['candidates']); print('ok', len(d['candidates']), 'candidates')\\\"\",\"description\":\"Validate output.json shape and parse\"}"
+    ],
+    "helper_invoked": false,
+    "read_skill": false,
+    "colab_invoked": false,
+    "log_found": true
+  },
+  "text_chars": 963
+}

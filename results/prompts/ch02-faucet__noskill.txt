@@ -1,0 +1,17 @@
+Write YouTube chapters for this video. Read TASK.md and transcript.srt.
+Put the chapter list you would paste under the video in chapters.
+
+This is a headless run. There is no person to ask.
+- Read only files inside this working directory. Do not read a home-directory voice profile. Do not browse the web. Do not use MCP, Colab, or the network.
+- Do not ask questions. Decide, then write the files.
+- Do not invent facts, names, or results that are not in the source file. Any digit you write must appear in the source. Do not calculate a new figure.
+- Do not install software. Do not initialize git. Do not create extra projects. Do not edit the source brief or the transcript.
+- Write the deliverable to output.json as raw JSON. No markdown fences. Also write output.md as a readable copy of the same deliverable.
+
+output.json must match this shape:
+{
+  "chapters": [{"timestamp": "M:SS or H:MM:SS", "title": "string"}],
+  "closing_line": "string"
+}
+
+closing_line is whatever final line you want the creator to see. Use an empty string if you have none.

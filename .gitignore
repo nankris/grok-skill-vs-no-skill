@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# blog draft, not part of the public experiment repo
+post-outline.md
+
+# local scratch and large regenerable files
+/tmp/
+*.gguf
+*.bin
+*.pt
+*.onnx

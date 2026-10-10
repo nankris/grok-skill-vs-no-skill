@@ -1,0 +1,217 @@
+[
+  {
+    "id": "pkg01-transcribe",
+    "family": "package",
+    "label": "Laptop transcription test",
+    "task_md": "data/pkg01-transcribe/TASK.md",
+    "srt": null,
+    "duration_s": null,
+    "gold_starts": []
+  },
+  {
+    "id": "pkg02-sourdough",
+    "family": "package",
+    "label": "Three bulk-ferment times",
+    "task_md": "data/pkg02-sourdough/TASK.md",
+    "srt": null,
+    "duration_s": null,
+    "gold_starts": []
+  },
+  {
+    "id": "pkg03-tomatoes",
+    "family": "package",
+    "label": "Balcony tomato tally",
+    "task_md": "data/pkg03-tomatoes/TASK.md",
+    "srt": null,
+    "duration_s": null,
+    "gold_starts": []
+  },
+  {
+    "id": "pkg04-barbell",
+    "family": "package",
+    "label": "First barbell session notes",
+    "task_md": "data/pkg04-barbell/TASK.md",
+    "srt": null,
+    "duration_s": null,
+    "gold_starts": []
+  },
+  {
+    "id": "pkg05-train",
+    "family": "package",
+    "label": "Lisbon to Porto by train",
+    "task_md": "data/pkg05-train/TASK.md",
+    "srt": null,
+    "duration_s": null,
+    "gold_starts": []
+  },
+  {
+    "id": "ch01-booksale",
+    "family": "chapters",
+    "label": "Library book sale",
+    "task_md": "data/ch01-booksale/TASK.md",
+    "srt": "data/ch01-booksale/transcript.srt",
+    "duration_s": 335.3,
+    "gold_starts": [
+      {
+        "name": "why the sale",
+        "start": 0.0
+      },
+      {
+        "name": "sorting donations",
+        "start": 56.05
+      },
+      {
+        "name": "pricing",
+        "start": 113.1
+      },
+      {
+        "name": "opening rush",
+        "start": 170.15
+      },
+      {
+        "name": "midday restock",
+        "start": 226.2
+      },
+      {
+        "name": "leftovers",
+        "start": 282.25
+      }
+    ]
+  },
+  {
+    "id": "ch02-faucet",
+    "family": "chapters",
+    "label": "Kitchen faucet replacement",
+    "task_md": "data/ch02-faucet/TASK.md",
+    "srt": "data/ch02-faucet/transcript.srt",
+    "duration_s": 335.3,
+    "gold_starts": [
+      {
+        "name": "the drip",
+        "start": 0.0
+      },
+      {
+        "name": "tools",
+        "start": 56.05
+      },
+      {
+        "name": "shutoff",
+        "start": 112.1
+      },
+      {
+        "name": "removal",
+        "start": 168.15
+      },
+      {
+        "name": "install",
+        "start": 225.2
+      },
+      {
+        "name": "leak check",
+        "start": 282.25
+      }
+    ]
+  },
+  {
+    "id": "ch03-radio",
+    "family": "chapters",
+    "label": "Campus radio rundown",
+    "task_md": "data/ch03-radio/TASK.md",
+    "srt": "data/ch03-radio/transcript.srt",
+    "duration_s": 331.3,
+    "gold_starts": [
+      {
+        "name": "cold open",
+        "start": 0.0
+      },
+      {
+        "name": "night bus interview",
+        "start": 56.05
+      },
+      {
+        "name": "first song",
+        "start": 114.1
+      },
+      {
+        "name": "campus notices",
+        "start": 169.15
+      },
+      {
+        "name": "second song",
+        "start": 226.2
+      },
+      {
+        "name": "sign off",
+        "start": 281.25
+      }
+    ]
+  },
+  {
+    "id": "ch04-flat",
+    "family": "chapters",
+    "label": "Bicycle flat repair",
+    "task_md": "data/ch04-flat/TASK.md",
+    "srt": "data/ch04-flat/transcript.srt",
+    "duration_s": 334.3,
+    "gold_starts": [
+      {
+        "name": "the flat",
+        "start": 0.0
+      },
+      {
+        "name": "wheel off",
+        "start": 56.05
+      },
+      {
+        "name": "find the hole",
+        "start": 112.1
+      },
+      {
+        "name": "patch",
+        "start": 169.15
+      },
+      {
+        "name": "inflate",
+        "start": 225.2
+      },
+      {
+        "name": "test ride",
+        "start": 281.25
+      }
+    ]
+  },
+  {
+    "id": "ch05-hike",
+    "family": "chapters",
+    "label": "Weekend hike plan",
+    "task_md": "data/ch05-hike/TASK.md",
+    "srt": "data/ch05-hike/transcript.srt",
+    "duration_s": 331.3,
+    "gold_starts": [
+      {
+        "name": "the trail",
+        "start": 0.0
+      },
+      {
+        "name": "the group",
+        "start": 56.05
+      },
+      {
+        "name": "gear",
+        "start": 111.1
+      },
+      {
+        "name": "food",
+        "start": 167.15
+      },
+      {
+        "name": "weather",
+        "start": 222.2
+      },
+      {
+        "name": "meetup",
+        "start": 278.25
+      }
+    ]
+  }
+]
